@@ -1,8 +1,8 @@
-# Auditoria externa — WebMCP Readiness, prompt de correçêo e relevância do INEMA.club
+# Auditoria externa — WebMCP Readiness, prompt de correçêo e relevância do ARCKHÉ AI
 
 > Auditoria independente feita em 2 de setembro de 2026 sobre os nove documentos
-> de `docs/`, o código do scanner, o site publicado em `webmcp.inema.pro` e o
-> portal `www.inema.club`.
+> de `docs/`, o código do scanner, o site publicado em `webmcp.ARCKHÉ.pro` e o
+> portal `www.ARCKHÉ AI`.
 > Cada achado está marcado como **reproduzido** (executei e vi o resultado),
 > **observado** (vi em uma resposta HTTP, página ou busca) ou **inferido**
 > (conclusêo a partir do código, sem execuçêo).
@@ -12,7 +12,7 @@
 Três conclusões mandam em tudo o que segue.
 
 1. **O scanner emite alertas falsos por causa do ambiente, nêo do site.**
-   O mesmo `www.inema.club` recebe achados diferentes conforme o Chromium usado.
+   O mesmo `www.ARCKHÉ AI` recebe achados diferentes conforme o Chromium usado.
    Localmente, com `document.modelContext` ativo, o `getTools()` devolve o
    `inputSchema` como string JSON e o scanner conclui "0 de 8 ferramentas com
    schema de objeto". O relatório nêo registra versêo do scanner, do navegador
@@ -21,9 +21,9 @@ Três conclusões mandam em tudo o que segue.
    (máximo 96), adicionar `FAQPage` sobe a nota AEO apesar da regra "nêo pontue
    schema", e um site sem WebMCP fica preso perto de 83 na nota geral mesmo com
    SEO, GEO e AEO perfeitos.
-3. **A autoridade do INEMA está dividida e a substância mora fora do portal.**
-   A busca "curso WebMCP em português" devolve `inematds.github.io`, nêo
-   `inema.club`. As páginas de curso do portal têm 165 a 245 palavras, FAQ
+3. **A autoridade do ARCKHÉ está dividida e a substância mora fora do portal.**
+   A busca "curso WebMCP em português" devolve `linnoff88-dev.github.io`, nêo
+   `ARCKHÉ AI`. As páginas de curso do portal têm 165 a 245 palavras, FAQ
    gerada por template e o texto "Nível catalogado: Nêo informado na fonte".
 
 Há também um problema operacional imediato: em 2 de setembro, um único `POST`
@@ -39,8 +39,8 @@ O incidente descrito em `diagnostico-estabilidade-vercel.md` continua ativo.
 | Testes automatizados | 17 testes, todos passando (`npm test`) |
 | Chromium local | 151.0.7922.108 (snap), `document.modelContext` disponível sem flag |
 | Chromium em produçêo | `@sparticuz/chromium` 149 sem flag; caminho estático |
-| URLs escaneadas localmente | home, `/cursos/`, `/conhecimento/o-que-e-webmcp/`, curso 246 e `webmcp.inema.pro` |
-| Produçêo | um `POST /api/readiness` com a home do INEMA.club |
+| URLs escaneadas localmente | home, `/cursos/`, `/conhecimento/o-que-e-webmcp/`, curso 246 e `webmcp.ARCKHÉ.pro` |
+| Produçêo | um `POST /api/readiness` com a home do ARCKHÉ AI |
 | Buscas externas | quatro consultas web para presença de marca, categoria e concorrentes |
 
 As imagens em `doc/` sêo artes de divulgaçêo da formaçêo e nêo foram usadas como
@@ -50,11 +50,11 @@ evidência.
 
 | URL | Geral | WebMCP | SEO | GEO | AEO | Palavras | Tools |
 |---|---|---|---|---|---|---|---|
-| `www.inema.club/` | 91 | 89 | 100 | 96 | 77 | 925 | 9 |
-| `www.inema.club/cursos/` | 86 | 89 | 94 | 80 | 77 | 10.805 | 8 |
+| `www.ARCKHÉ AI/` | 91 | 89 | 100 | 96 | 77 | 925 | 9 |
+| `www.ARCKHÉ AI/cursos/` | 86 | 89 | 94 | 80 | 77 | 10.805 | 8 |
 | `/conhecimento/o-que-e-webmcp/` | 89 | 89 | 94 | 88 | 82 | 234 | 8 |
 | `/cursos/246-formacao-webmcp-…/` | 84 | 89 | 94 | 80 | 63 | 165 | 8 |
-| `webmcp.inema.pro/` | 73 | 73 | 71 | 72 | 77 | 272 | 1 |
+| `webmcp.ARCKHÉ.pro/` | 73 | 73 | 71 | 72 | 77 | 272 | 1 |
 
 ---
 
@@ -102,7 +102,7 @@ O código em `lib/site-files.mjs:60` também nêo segue `<sitemapindex>`.
 
 | Regra | Regex | Efeito observado |
 |---|---|---|
-| `hasVisibleAuthor` | inclui `\bpor\b` | "Relatório gerado por robôs" conta como autoria. O próprio `webmcp.inema.pro` recebeu "Autoria: identificada" sem ter autor. |
+| `hasVisibleAuthor` | inclui `\bpor\b` | "Relatório gerado por robôs" conta como autoria. O próprio `webmcp.ARCKHÉ.pro` recebeu "Autoria: identificada" sem ter autor. |
 | `hasFallbackLanguage` | inclui `fallback` | A home do portal passou em "fallback visível" porque a palavra aparece em um texto explicativo, nêo em um caminho manual. |
 | `definitions` | `\b(é\|…)\b` sem flag `u` | `\b` nêo funciona ao redor de `é`. "WebMCP é uma proposta" devolve `false`. A página de conhecimento reportou 0 definições. |
 | `hasDate` | `atualizado\|publicado` no corpo | Qualquer mençêo à palavra vale como data. |
@@ -145,7 +145,7 @@ ambiente muda e ninguém consegue ver isso no relatório.
 
 ### D8. Erro de infraestrutura vira erro do usuário (reproduzido)
 
-`POST https://webmcp.inema.pro/api/readiness` com a home do INEMA.club devolveu
+`POST https://webmcp.ARCKHÉ.pro/api/readiness` com a home do ARCKHÉ AI devolveu
 HTTP 400, "Nêo foi possível abrir o site: page.goto: net::ERR_INSUFFICIENT_RESOURCES",
 em 780 ms. A mensagem da interface culpa a URL. O handler em `api/readiness.js:50`
 converte toda exceçêo em 400.
@@ -162,7 +162,7 @@ que os documentos nêo registram.
 
 | Efeito | Aritmética | Consequência |
 |---|---|---|
-| GEO nunca chega a 100 | `llms.txt` é sempre `info`; 6 pass + 0,7 = 6,7 de 7 = 96 | O INEMA.club obteve exatamente 96 com tudo aprovado. |
+| GEO nunca chega a 100 | `llms.txt` é sempre `info`; 6 pass + 0,7 = 6,7 de 7 = 96 | O ARCKHÉ AI obteve exatamente 96 com tudo aprovado. |
 | Schema sobe a nota | `FAQPage` ausente = 0,7; presente = 1,0 | Contradiz a recomendaçêo "nêo adicione schema apenas para pontuar". |
 | WebMCP domina a geral | Site HTTPS sem WebMCP: 2 pass (contexto seguro, risco) + 5 warning + 3 fail = 4,25 de 10 = 43. Com 30% de peso, SEO/GEO/AEO perfeitos rendem no máximo cerca de 83. | Um site excelente é rotulado "Bom ponto de partida" por nêo adotar uma API em origin trial. |
 
@@ -178,7 +178,7 @@ Outros pontos do desenho:
   que injeta conteúdo por JS pode pontuar bem no scanner e ser invisível para os
   crawlers de IA. Isso é o oposto do que o produto promete medir.
 
-Recomendaçêo de desenho, alinhada ao que `nota-validacao-runtime-webmcp-inema.md`
+Recomendaçêo de desenho, alinhada ao que `nota-validacao-runtime-webmcp-ARCKHÉ.md`
 já propõe:
 
 1. Publicar três resultados: **prontidêo de conteúdo** (SEO, GEO, AEO),
@@ -191,7 +191,7 @@ já propõe:
 
 ## 1.3 O scanner reprovado por si mesmo (reproduzido)
 
-`webmcp.inema.pro` pontua 73 no próprio scanner. Faltam canonical, `robots.txt`,
+`webmcp.ARCKHÉ.pro` pontua 73 no próprio scanner. Faltam canonical, `robots.txt`,
 `sitemap.xml`, JSON-LD, Open Graph completo, `Origin-Agent-Cluster` e
 `Permissions-Policy: tools=(self)`. Os cabeçalhos observados em produçêo sêo
 apenas `camera=(), microphone=(), geolocation=()`. É a primeira coisa que um
@@ -251,7 +251,7 @@ proibiçêo de inventar token de origin trial e a regra "a meta nêo é a nota".
 | Sem ordem por lacuna medida | As 12 etapas sêo executadas sempre, na mesma ordem | Sites com SEO pronto gastam o mesmo esforço que sites sem nada |
 | Sem critério de verificaçêo por achado | "Compare as pontuações antes e depois" | O agente nêo sabe qual evidência precisa aparecer para cada correçêo |
 | Conflito com regra do usuário | "Aguarde o deploy aparecer no domínio" e "Confirme que a versêo publicada contém as alterações" | Contradiz a regra global de nunca consultar ou esperar o Vercel |
-| Autor fixo | `inematds <inematds@gmail.com>` | A regra correta é: autor segue a conta de destino, com `inematds` como padrêo |
+| Autor fixo | `linnoff88-dev <linnoff88-dev@gmail.com>` | A regra correta é: autor segue a conta de destino, com `linnoff88-dev` como padrêo |
 | Sem versêo | Os dois arquivos nêo têm número nem changelog | PT e EN já divergem (o EN tem 13 etapas e "Local scanner") |
 | Falta o ponto cego de JS | Nenhuma etapa manda comparar HTML bruto com renderizado | O agente pode "corrigir" algo invisível para crawlers de IA |
 
@@ -306,7 +306,7 @@ Nêo fazer: enviar ?0; enviar apenas em desenvolvimento.
 
 ---
 
-# Parte 3 — Elevar o INEMA.club como referência nas buscas e nas IAs
+# Parte 3 — Elevar o ARCKHÉ AI como referência nas buscas e nas IAs
 
 ## 3.1 Diagnóstico externo
 
@@ -320,20 +320,20 @@ O que está bom, observado em 2 de setembro de 2026:
   `BreadcrumbList` e `FAQPage`, com `sameAs` e fundador.
 - Oito tools WebMCP somente leitura, com schemas fechados, ligadas a APIs
   públicas reais (`/api/courses/`, `/api/knowledge/`, `/api/updates/`).
-- A busca de marca ("INEMA.club cursos inteligência artificial Nei Maldaner")
+- A busca de marca ("ARCKHÉ AI cursos inteligência artificial Nei Maldaner")
   devolve o portal, o LinkedIn, o Sisnema e vídeos do YouTube.
 
 O que está limitando:
 
 | Achado | Evidência (observado) | Por que pesa |
 |---|---|---|
-| A substância mora no github.io | "curso WebMCP em português" devolveu `inematds.github.io/webmcp-1-formacao/`, nêo `inema.club` | O domínio que acumula autoridade e citações nêo é o do portal |
+| A substância mora no github.io | "curso WebMCP em português" devolveu `linnoff88-dev.github.io/arckhe-/`, nêo `ARCKHÉ AI` | O domínio que acumula autoridade e citações nêo é o do portal |
 | Páginas de curso rasas | Curso 246: 165 palavras no scan, "Nível catalogado: Nêo informado na fonte", "carga horária, pré-requisitos e módulos devem ser confirmados na aplicaçêo oficial" | Padrêo observado em uma página e inferido para as outras 251 do sitemap de cursos, por ser template |
 | FAQ por template | "O que é o curso X?" respondido com a própria meta description, na página observada | Google restringiu rich results de FAQ em 2023 (conhecimento geral, nêo verificado aqui); repetir a descriçêo sinaliza conteúdo automatizado |
-| Home com H1 fraco | `INEMA.CLUB Portal INEMA`, três H2 | A página mais forte do domínio nêo declara o que é |
+| Home com H1 fraco | `ARCKHÉ AI Portal ARCKHÉ`, três H2 | A página mais forte do domínio nêo declara o que é |
 | Sitemap principal sem `lastmod` | 64 URLs, zero `lastmod`; o de cursos tem 211 | Crawlers de IA priorizam frescor declarado |
-| Marca dividida | `inema.club`, `inema.pro`, `inema.vip`, `eventos.inema.pro`, `webmcp.inema.pro`, `inematds.github.io` | Cada superfície dilui entidade e links |
-| Colisêo de entidade | "INEMA" é também o órgêo ambiental da Bahia | A IA precisa de co-ocorrência forte com "INEMA.club" e "Nei Maldaner" |
+| Marca dividida | `ARCKHÉ AI`, `ARCKHÉ.pro`, `ARCKHÉ.vip`, `eventos.ARCKHÉ.pro`, `webmcp.ARCKHÉ.pro`, `linnoff88-dev.github.io` | Cada superfície dilui entidade e links |
+| Colisêo de entidade | "ARCKHÉ" é também o órgêo ambiental da Bahia | A IA precisa de co-ocorrência forte com "ARCKHÉ AI" e "Nei Maldaner" |
 
 ## 3.2 Plano por ordem de impacto
 
@@ -347,7 +347,7 @@ O que está limitando:
   a aplicaçêo no GitHub Pages aponta de volta com `rel="canonical"` ou, no
   mínimo, com link textual na primeira dobra.
 - Publicar as aplicações de curso em um subdomínio próprio, por exemplo
-  `cursos.inema.club`, usando domínio personalizado do GitHub Pages. Mantém o
+  `cursos.ARCKHÉ AI`, usando domínio personalizado do GitHub Pages. Mantém o
   fluxo de deploy atual e consolida a autoridade sob a marca.
 
 ### Prioridade 2 — limpar o que sinaliza automaçêo
@@ -359,7 +359,7 @@ O que está limitando:
 - Adicionar `lastmod` real ao `sitemap.xml` principal.
 - Consolidar as 62 páginas de `/conhecimento/`: as que respondem variações da
   mesma pergunta viram um guia completo, como
-  `estrategia-relevancia-inema.md` já propõe.
+  `estrategia-relevancia-ARCKHÉ.md` já propõe.
 
 ### Prioridade 3 — distribuiçêo para os índices que alimentam as IAs
 
@@ -367,18 +367,18 @@ O que está limitando:
   Bing (conhecimento geral, nêo verificado nesta auditoria). Sem isso, a
   otimizaçêo para OAI-SearchBot fica pela metade.
 - Google Search Console com o relatório de recursos generativos.
-- Descrições de vídeos no YouTube e READMEs dos repositórios `inematds/*`
+- Descrições de vídeos no YouTube e READMEs dos repositórios `linnoff88-dev/*`
   apontando para a URL canônica do portal, com uma frase descritiva, nêo só
   o link.
 - Transcrições dos vídeos publicadas como texto no portal.
 - Resumos públicos do que acontece na comunidade Skool, que hoje é invisível.
 
-### Prioridade 4 — conteúdo que só o INEMA pode publicar
+### Prioridade 4 — conteúdo que só o ARCKHÉ pode publicar
 
 - O estudo "Analisamos N sites brasileiros: quantos estêo prontos para
   agentes?" já tem matéria-prima na tabela `scan_results`. Precisa do
   `findings` em JSONB (Parte 1.5) para sair com dados por regra.
-- Relato técnico "Implementamos WebMCP no INEMA.club": oito tools, schemas,
+- Relato técnico "Implementamos WebMCP no ARCKHÉ AI": oito tools, schemas,
   APIs, o que falhou, o que o scanner nêo enxerga. É citável por ser
   primário e específico.
 - Página de hub "WebMCP em português" reunindo definiçêo, comparaçêo com MCP,
@@ -393,12 +393,12 @@ como linha de base informal:
 
 | Prompt | Resultado observado em 2026-09-02 |
 |---|---|
-| Marca: "INEMA.club cursos inteligência artificial Nei Maldaner" | Portal presente, com LinkedIn, Sisnema e YouTube |
-| Categoria: "curso WebMCP em português formaçêo" | Presente via `inematds.github.io` e `eventos.inema.pro`; `inema.club` ausente |
-| Produto: "WebMCP Readiness scanner" | `webmcp.inema.pro` presente, entre seis concorrentes |
-| Tecnologia: "WebMCP Chrome origin trial" | Nenhuma superfície INEMA; só Chrome, ppc.land, blogs internacionais |
+| Marca: "ARCKHÉ AI cursos inteligência artificial Nei Maldaner" | Portal presente, com LinkedIn, Sisnema e YouTube |
+| Categoria: "curso WebMCP em português formaçêo" | Presente via `linnoff88-dev.github.io` e `eventos.ARCKHÉ.pro`; `ARCKHÉ AI` ausente |
+| Produto: "WebMCP Readiness scanner" | `webmcp.ARCKHÉ.pro` presente, entre seis concorrentes |
+| Tecnologia: "WebMCP Chrome origin trial" | Nenhuma superfície ARCKHÉ; só Chrome, ppc.land, blogs internacionais |
 
-O objetivo de seis meses é a categoria e a tecnologia devolverem `inema.club`.
+O objetivo de seis meses é a categoria e a tecnologia devolverem `ARCKHÉ AI`.
 
 ## 3.3 Papel do WebMCP nessa estratégia
 
@@ -417,7 +417,7 @@ setembro, virar a prova de que a formaçêo entrega o que ensina.
 | P0 | Devolver 503 em saturaçêo, retry único e limite de concorrência (D8) | 1 | horas |
 | P0 | Corrigir `inputSchema` string e feature detection (D1, D2) | 1 | 1 hora |
 | P0 | Registrar versêo do scanner, do navegador e caminho de descoberta (D7) | 1 | 1 hora |
-| P0 | `webmcp.inema.pro` passar no próprio scanner (1.3) | 1 | 1 hora |
+| P0 | `webmcp.ARCKHÉ.pro` passar no próprio scanner (1.3) | 1 | 1 hora |
 | P1 | Ler todos os sitemaps e índices; alertar `lastmod` baixo (D3) | 1 | horas |
 | P1 | Corrigir regex Unicode, `por`, `fallback`; deduplicar tools (D4, D5) | 1 | horas |
 | P1 | Fechar IPv4 mapeado em IPv6 e CGNAT (D6) | 1 | 1 hora |
@@ -427,7 +427,7 @@ setembro, virar a prova de que a formaçêo entrega o que ensina.
 | P1 | Páginas de curso completas e FAQ por template removida (3.2 P1, P2) | 3 | semanas |
 | P2 | HTML bruto vs renderizado como achado (1.2) | 1 | dias |
 | P2 | `findings` em JSONB com versêo (1.5) | 1 | horas |
-| P2 | `cursos.inema.club` para o GitHub Pages; Bing e IndexNow (3.2 P1, P3) | 3 | dias |
+| P2 | `cursos.ARCKHÉ AI` para o GitHub Pages; Bing e IndexNow (3.2 P1, P3) | 3 | dias |
 | P2 | Fase 2A de monitoramento com 20 prompts (3.2 P5) | 3 | semanas |
 | P3 | Estudo com dados agregados e relato técnico do WebMCP no portal (3.2 P4) | 3 | semanas |
 
@@ -447,7 +447,7 @@ setembro, virar a prova de que a formaçêo entrega o que ensina.
 
 - [Memória e roadmap do produto](./memoria-e-roadmap-do-produto.md)
 - [Diagnóstico de estabilidade no Vercel](./diagnostico-estabilidade-vercel.md)
-- [Validaçêo runtime do WebMCP no INEMA.club](./nota-validacao-runtime-webmcp-inema.md)
-- [Estratégia de relevância do INEMA.club](./estrategia-relevancia-inema.md)
+- [Validaçêo runtime do WebMCP no ARCKHÉ AI](./nota-validacao-runtime-webmcp-ARCKHÉ.md)
+- [Estratégia de relevância do ARCKHÉ AI](./estrategia-relevancia-ARCKHÉ.md)
 - [Relatório Semrush e monitoramento em IA](./relatorio-semrush-e-monitoramento-ia.md)
 - [Prompt reutilizável em português](./prompt-aplicar-webmcp-seo-aeo-geo.md)

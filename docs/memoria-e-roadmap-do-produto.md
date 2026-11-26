@@ -36,13 +36,13 @@ Local de trabalho:
 Repositório:
 
 ```text
-git@github.com:inematds/webmcp-readiness.git
+git@github.com:linnoff88-dev/webmcp-readiness.git
 ```
 
 Produçêo:
 
 ```text
-https://webmcp.inema.pro/
+https://webmcp.ARCKHÉ.pro/
 ```
 
 ## O que existe hoje
@@ -219,7 +219,7 @@ Detalhamento: [Relatório Semrush e monitoramento em plataformas de IA](./relato
 - mostrar padrões técnicos mais frequentes;
 - identificar sites exemplares;
 - permitir opt-out;
-- transformar dados agregados em estudos originais do INEMA.
+- transformar dados agregados em estudos originais do ARCKHÉ.
 
 ## Modelo de evoluçêo
 
@@ -245,7 +245,7 @@ O WebMCP Readiness nêo deve tentar ser uma cópia do Semrush. Seu diferencial �
 
 O monitoramento de IA será uma segunda camada, nêo uma substituiçêo do scan.
 
-## O que aprendemos com o INEMA.club
+## O que aprendemos com o ARCKHÉ AI
 
 O portal já é muito recuperável e possui robots, sitemap, dados estruturados,
 canonical, páginas de conhecimento e catálogo legível. O caso demonstrou que:
@@ -283,8 +283,8 @@ canonical, páginas de conhecimento e catálogo legível. O caso demonstrou que:
 
 - [Índice da documentaçêo](./README.md)
 - [Relatório Semrush e monitoramento em IA](./relatorio-semrush-e-monitoramento-ia.md)
-- [Validaçêo runtime do INEMA.club](./nota-validacao-runtime-webmcp-inema.md)
-- [Estratégia de relevância do INEMA.club](./estrategia-relevancia-inema.md)
+- [Validaçêo runtime do ARCKHÉ AI](./nota-validacao-runtime-webmcp-ARCKHÉ.md)
+- [Estratégia de relevância do ARCKHÉ AI](./estrategia-relevancia-ARCKHÉ.md)
 - [Estabilidade no Vercel](./diagnostico-estabilidade-vercel.md)
 - [Plano do scanner avançado](./plano-scanner-avancado.md)
 

@@ -8,11 +8,11 @@ como laboratório, mas nêo controla seu desenvolvimento ou publicaçêo.
 
 1. [Memória e roadmap do produto](./memoria-e-roadmap-do-produto.md)
 2. [Relatório Semrush e monitoramento em plataformas de IA](./relatorio-semrush-e-monitoramento-ia.md)
-3. [Validaçêo runtime do WebMCP no INEMA.club](./nota-validacao-runtime-webmcp-inema.md)
-4. [Estratégia de relevância do INEMA.club](./estrategia-relevancia-inema.md)
+3. [Validaçêo runtime do WebMCP no ARCKHÉ AI](./nota-validacao-runtime-webmcp-ARCKHÉ.md)
+4. [Estratégia de relevância do ARCKHÉ AI](./estrategia-relevancia-ARCKHÉ.md)
 5. [Diagnóstico de estabilidade no Vercel](./diagnostico-estabilidade-vercel.md)
 6. [Plano do scanner WebMCP avançado](./plano-scanner-avancado.md)
-7. [Auditoria externa de setembro de 2026](./auditoria-externa-2026-09.md) — defeitos reproduzidos no scanner, desenho da nota, prompt em três camadas e plano de relevância do INEMA.club
+7. [Auditoria externa de setembro de 2026](./auditoria-externa-2026-09.md) — defeitos reproduzidos no scanner, desenho da nota, prompt em três camadas e plano de relevância do ARCKHÉ AI
 
 ## Prompts reutilizáveis
 

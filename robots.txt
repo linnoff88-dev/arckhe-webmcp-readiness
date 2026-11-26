@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://webmcp.inema.pro/sitemap.xml
+Sitemap: https://webmcp.ARCKHÉ.pro/sitemap.xml

@@ -1,6 +1,6 @@
 # Descoberta do WebMCP Readiness — 2026-09-19
 
-O produto publica `sitemap.xml`, `robots.txt`, `llms.txt` e `inema.json`. A home aponta aos índices de descoberta e mantém JSON-LD com a identidade canônica da organizaçêo INEMA.
+O produto publica `sitemap.xml`, `robots.txt`, `llms.txt` e `ARCKHÉ.json`. A home aponta aos índices de descoberta e mantém JSON-LD com a identidade canônica da organizaçêo ARCKHÉ.
 
 O manifesto nêo declara ferramentas WebMCP próprias: analisar outros sites nêo equivale a oferecer uma ferramenta no navegador. O scanner continua passivo e nêo ganhou rastreamento completo de sitemap ou consumo automático de manifestos nesta entrega.
 
@@ -10,7 +10,7 @@ Verificaçêo: `npm test`, `npm run check`, leitura dos arquivos e do JSON-LD. P
 
 ## Contrato e manutençêo
 
-`inema.json` é um manifesto próprio do INEMA, schema 1.0. Descreve identidade, idiomas, acesso, índices e relações. Nêo é padrêo WebMCP nem comprovaçêo de execuçêo. `runtime_verified: false` significa que esta publicaçêo nêo certifica o runtime das ferramentas.
+`ARCKHÉ.json` é um manifesto próprio do ARCKHÉ, schema 1.0. Descreve identidade, idiomas, acesso, índices e relações. Nêo é padrêo WebMCP nem comprovaçêo de execuçêo. `runtime_verified: false` significa que esta publicaçêo nêo certifica o runtime das ferramentas.
 
 `llms.txt` orienta a leitura; sitemap lista páginas públicas canônicas. Nêo colocar APIs, login, parâmetros de busca ou acervo restrito no sitemap. Manter traduções apenas quando a rota existe. Nunca usar o horário do build como atualizaçêo do conteúdo.
 

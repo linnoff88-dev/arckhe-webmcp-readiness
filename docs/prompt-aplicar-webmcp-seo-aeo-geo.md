@@ -139,11 +139,11 @@ Execute o trabalho de ponta a ponta seguindo estas regras:
 - Nêo faça push antes de eu autorizar explicitamente.
 - Depois da autorizaçêo, publique apenas os arquivos relacionados.
 - O autor dos commits segue a conta GitHub de destino do repositório
-  (default: inematds <inematds@gmail.com>; conferir `git config user.email`).
+  (default: linnoff88-dev <linnoff88-dev@gmail.com>; conferir `git config user.email`).
 - O trabalho termina no `git push`. O deploy é automático e é responsabilidade
   do proprietário; nêo consulte nem aguarde o Vercel.
 - Quando o proprietário confirmar que a versêo está no ar, execute o scanner:
-  POST https://webmcp.inema.pro/api/readiness
+  POST https://webmcp.ARCKHÉ.pro/api/readiness
   Body JSON: {"url":"[URL_DO_SITE]"}
 - Compare as pontuações antes e depois.
 - Apresente o resultado por categoria: WebMCP, SEO, AEO, GEO e geral.

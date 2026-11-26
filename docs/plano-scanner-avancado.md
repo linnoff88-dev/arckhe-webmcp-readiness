@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Complementar o scan rápido do `webmcp.inema.pro` com um worker em VPS capaz de
+Complementar o scan rápido do `webmcp.ARCKHÉ.pro` com um worker em VPS capaz de
 auditar páginas renderizadas, bundles JavaScript externos e, quando o navegador
 permitir, ferramentas WebMCP imperativas em tempo de execuçêo.
 
@@ -100,7 +100,7 @@ df -h / /dev/shm
 node --version
 docker --version
 google-chrome --version || chromium --version || chromium-browser --version
-curl -I https://www.inema.club/
+curl -I https://www.ARCKHÉ AI/
 ```
 
 Interpretaçêo:
@@ -117,7 +117,7 @@ No projeto que contém `playwright-core`, execute:
 
 ```bash
 CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)" \
-node scripts/validar-webmcp-browser.mjs https://www.inema.club/
+node scripts/validar-webmcp-browser.mjs https://www.ARCKHÉ AI/
 ```
 
 O script faz duas passagens:
@@ -156,7 +156,7 @@ em origin trial no Chrome 149 e também pode ser habilitado localmente em
 - Modo normal: ferramenta declarativa `buscar_cursos` detectada;
   `document.modelContext` ausente.
 - Modo experimental com `--enable-features=WebMCP`:
-  `document.modelContext` e `getTools()` disponíveis; oito ferramentas do INEMA
+  `document.modelContext` e `getTools()` disponíveis; oito ferramentas do ARCKHÉ
   retornadas.
 - O binário `@sparticuz/chromium` 149 presente no projeto é `x86-64` e nêo pode
   ser executado neste host ARM64. Na VPS ARM64, o worker deve usar o Chromium
@@ -219,6 +219,6 @@ Além da existência e descoberta de ferramentas, o modo futuro de execuçêo co
 - Separar ensaio determinístico de callbacks, automaçêo de controles e avaliaçêo por modelo de IA. Só registrar tokens/custo quando medidos no provedor.
 - Comparar a mesma tarefa e o mesmo estado inicial; nêo declarar ganho de desempenho apenas por contar ferramentas.
 
-O laboratório da formaçêo em `https://inematds.github.io/webmcp-2-builder/labs/jornada-estudos.html` oferece uma jornada fictícia e reversível. Seu roteiro local nêo é um agente nem prova suporte nativo.
+O laboratório da formaçêo em `https://linnoff88-dev.github.io/arckhe-/labs/jornada-estudos.html` oferece uma jornada fictícia e reversível. Seu roteiro local nêo é um agente nem prova suporte nativo.
 
 O scanner passivo permanece sem executar ferramentas. O extrator estático preserva os quatro hints do draft de 17/09/2026 (`readOnlyHint`, `untrustedContentHint`, `consequentialHint`, `debugging`), como indícios heurísticos, nêo como garantia de comportamento ou autorizaçêo. A execuçêo futura nêo pode confiar somente em `readOnlyHint` para autorizar chamadas.

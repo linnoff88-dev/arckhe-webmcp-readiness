@@ -4,35 +4,35 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Analise passivamente a prontidêo WebMCP de um site e obtenha evidências e recomendações.">
-  <meta name="inema-course" content="webmcp-zero-expert">
+  <meta name="ARCKHÉ-course" content="webmcp-zero-expert">
   <link rel="describedby" href="/llms.txt" type="text/plain">
-  <link rel="alternate" href="/inema.json" type="application/json" title="INEMA discovery">
+  <link rel="alternate" href="/ARCKHÉ.json" type="application/json" title="ARCKHÉ discovery">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <script>
     (function () {
       try {
-        var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}');
+        var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}');
         var d = document.documentElement;
         var dark = p.theme ? p.theme !== 'claro' : (localStorage.getItem('theme') !== 'light');
         if (dark) d.classList.add('dark'); else d.classList.remove('dark');
-        if (p.theme && p.theme !== 'inema-dark' && p.theme !== 'claro') d.setAttribute('data-theme', p.theme);
+        if (p.theme && p.theme !== 'ARCKHÉ-dark' && p.theme !== 'claro') d.setAttribute('data-theme', p.theme);
         if (p.fontScale) d.style.setProperty('--fs-root', p.fontScale + '%');
       } catch (e) { document.documentElement.classList.add('dark'); }
     })();
   </script>
-  <link rel="canonical" href="https://webmcp.inema.pro/">
-  <meta name="author" content="INEMA.CLUB">
+  <link rel="canonical" href="https://webmcp.ARCKHÉ.pro/">
+  <meta name="author" content="ARCKHÉ AI">
   <meta property="og:type" content="website">
   <meta property="og:title" content="WebMCP Readiness | Diagnóstico de sites">
   <meta property="og:description" content="Analise passivamente a prontidêo WebMCP, SEO, GEO e AEO de um site e obtenha evidências e recomendações.">
-  <meta property="og:url" content="https://webmcp.inema.pro/">
-  <meta property="og:image" content="https://webmcp.inema.pro/favicon.svg">
+  <meta property="og:url" content="https://webmcp.ARCKHÉ.pro/">
+  <meta property="og:image" content="https://webmcp.ARCKHÉ.pro/favicon.svg">
   <meta property="og:locale" content="pt_BR">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
-    {"@type":"WebSite","@id":"https://webmcp.inema.pro/#website","url":"https://webmcp.inema.pro/","name":"WebMCP Readiness","inLanguage":"pt-BR","publisher":{"@id":"https://www.inema.club/#organization"}},
-    {"@type":"Organization","@id":"https://www.inema.club/#organization","name":"INEMA.CLUB","url":"https://www.inema.club/"},
-    {"@type":"SoftwareApplication","name":"WebMCP Readiness","applicationCategory":"DeveloperApplication","operatingSystem":"Web","url":"https://webmcp.inema.pro/","description":"Scanner passivo de prontidêo WebMCP, SEO, GEO e AEO para sites públicos.","author":{"@id":"https://www.inema.club/#organization"},"dateModified":"2026-09-19"}
+    {"@type":"WebSite","@id":"https://webmcp.ARCKHÉ.pro/#website","url":"https://webmcp.ARCKHÉ.pro/","name":"WebMCP Readiness","inLanguage":"pt-BR","publisher":{"@id":"https://www.ARCKHÉ AI/#organization"}},
+    {"@type":"Organization","@id":"https://www.ARCKHÉ AI/#organization","name":"ARCKHÉ AI","url":"https://www.ARCKHÉ AI/"},
+    {"@type":"SoftwareApplication","name":"WebMCP Readiness","applicationCategory":"DeveloperApplication","operatingSystem":"Web","url":"https://webmcp.ARCKHÉ.pro/","description":"Scanner passivo de prontidêo WebMCP, SEO, GEO e AEO para sites públicos.","author":{"@id":"https://www.ARCKHÉ AI/#organization"},"dateModified":"2026-09-19"}
   ]}
   </script>
   <title>WebMCP Readiness | Diagnóstico de sites</title>
@@ -48,33 +48,33 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/site.css">
   <link rel="stylesheet" href="./assets/learn.css">
-  <script type="application/json" data-inema-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
   {
     "course": "webmcp-zero-expert",
     "tracks": [
       { "n": "1", "title": "WebMCP Builder", "modules": [
-        { "id": "1-1", "title": "WebMCP, MCP e Web agêntica", "topics": 6, "href": "https://inematds.github.io/webmcp-2-builder/" },
-        { "id": "1-2", "title": "Ambiente de desenvolvimento", "topics": 6, "href": "https://inematds.github.io/webmcp-2-builder/" },
-        { "id": "1-3", "title": "API declarativa", "topics": 6, "href": "https://inematds.github.io/webmcp-2-builder/" },
-        { "id": "1-4", "title": "API imperativa", "topics": 6, "href": "https://inematds.github.io/webmcp-2-builder/" }
+        { "id": "1-1", "title": "WebMCP, MCP e Web agêntica", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" },
+        { "id": "1-2", "title": "Ambiente de desenvolvimento", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" },
+        { "id": "1-3", "title": "API declarativa", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" },
+        { "id": "1-4", "title": "API imperativa", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" }
       ]},
       { "n": "2", "title": "WebMCP Integrator", "modules": [
-        { "id": "2-5", "title": "Boas ferramentas", "topics": 6, "href": "https://inematds.github.io/webmcp-3-integrator/" },
-        { "id": "2-6", "title": "Estado, erros e recuperaçêo", "topics": 6, "href": "https://inematds.github.io/webmcp-3-integrator/" },
-        { "id": "2-7", "title": "Sites existentes", "topics": 6, "href": "https://inematds.github.io/webmcp-3-integrator/" },
-        { "id": "2-8", "title": "Frameworks modernos", "topics": 6, "href": "https://inematds.github.io/webmcp-3-integrator/" }
+        { "id": "2-5", "title": "Boas ferramentas", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" },
+        { "id": "2-6", "title": "Estado, erros e recuperaçêo", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" },
+        { "id": "2-7", "title": "Sites existentes", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" },
+        { "id": "2-8", "title": "Frameworks modernos", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" }
       ]},
       { "n": "3", "title": "WebMCP Agent Developer", "modules": [
-        { "id": "3-9", "title": "Descoberta de ferramentas", "topics": 6, "href": "https://inematds.github.io/webmcp-4-agent-developer/" },
-        { "id": "3-10", "title": "Execuçêo de ferramentas", "topics": 6, "href": "https://inematds.github.io/webmcp-4-agent-developer/" },
-        { "id": "3-11", "title": "Cross-origin e permissões", "topics": 6, "href": "https://inematds.github.io/webmcp-4-agent-developer/" },
-        { "id": "3-12", "title": "Loop conversacional", "topics": 6, "href": "https://inematds.github.io/webmcp-4-agent-developer/" }
+        { "id": "3-9", "title": "Descoberta de ferramentas", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" },
+        { "id": "3-10", "title": "Execuçêo de ferramentas", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" },
+        { "id": "3-11", "title": "Cross-origin e permissões", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" },
+        { "id": "3-12", "title": "Loop conversacional", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" }
       ]},
       { "n": "4", "title": "WebMCP Expert", "modules": [
-        { "id": "4-13", "title": "Segurança", "topics": 6, "href": "https://inematds.github.io/webmcp-5-expert/" },
-        { "id": "4-14", "title": "WebMCP, backend e MCP", "topics": 6, "href": "https://inematds.github.io/webmcp-5-expert/" },
-        { "id": "4-15", "title": "Evals e observabilidade", "topics": 6, "href": "https://inematds.github.io/webmcp-5-expert/" },
-        { "id": "4-16", "title": "Produçêo e governança", "topics": 6, "href": "https://inematds.github.io/webmcp-5-expert/" }
+        { "id": "4-13", "title": "Segurança", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" },
+        { "id": "4-14", "title": "WebMCP, backend e MCP", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" },
+        { "id": "4-15", "title": "Evals e observabilidade", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" },
+        { "id": "4-16", "title": "Produçêo e governança", "topics": 6, "href": "https://linnoff88-dev.github.io/arckhe-/" }
       ]}
     ]
   }
@@ -83,10 +83,10 @@
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
   <!--
   THESIS: O diagnóstico é uma bancada de evidências, nêo um formulário promocional nem um placar decorativo.
-  OWN-WORLD: Dark INEMA com superfícies técnicas, âmbar para decisões e ciano para leitura operacional.
+  OWN-WORLD: Dark ARCKHÉ com superfícies técnicas, âmbar para decisões e ciano para leitura operacional.
   STORY: O usuário informa a URL, acompanha a análise passiva, entende bloqueadores e exporta o relatório.
   FIRST VIEWPORT: Contexto e formulário à esquerda; estado do diagnóstico à direita, visível antes do scroll.
-  FORM: Ferramenta operacional dentro do mundo vinculante formato-curso-v2; seed key: pinned-inema-v2.
+  FORM: Ferramenta operacional dentro do mundo vinculante formato-curso-v2; seed key: pinned-ARCKHÉ-v2.
   FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md
   -->
   <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -101,23 +101,23 @@
             <span class="font-bold hidden sm:inline lg:inline">WebMCP Readiness</span>
           </a>
           <span class="text-neutral-600 hidden sm:inline">|</span>
-          <a href="https://inema.club" target="_blank" rel="noreferrer" class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline">INEMA.CLUB</a>
+          <a href="https://ARCKHÉ AI" target="_blank" rel="noreferrer" class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline">ARCKHÉ AI</a>
         </div>
         <div class="flex items-center gap-1 sm:gap-2">
           <div class="hidden lg:flex items-center gap-1">
-            <a href="https://inematds.github.io/webmcp-1-formacao/#builder" class="px-3 py-2 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400">Builder</a>
-            <a href="https://inematds.github.io/webmcp-1-formacao/#integrator" class="px-3 py-2 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400">Integrator</a>
-            <a href="https://inematds.github.io/webmcp-1-formacao/#agent-developer" class="px-3 py-2 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400">Agent</a>
-            <a href="https://inematds.github.io/webmcp-1-formacao/#expert" class="px-3 py-2 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400">Expert</a>
+            <a href="https://linnoff88-dev.github.io/arckhe-/#builder" class="px-3 py-2 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400">Builder</a>
+            <a href="https://linnoff88-dev.github.io/arckhe-/#integrator" class="px-3 py-2 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400">Integrator</a>
+            <a href="https://linnoff88-dev.github.io/arckhe-/#agent-developer" class="px-3 py-2 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400">Agent</a>
+            <a href="https://linnoff88-dev.github.io/arckhe-/#expert" class="px-3 py-2 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400">Expert</a>
           </div>
           <a href="index.html" class="hidden md:inline-flex px-3 py-2 rounded-lg text-sm font-semibold text-sky-400 bg-sky-500/10">Readiness</a>
-          <button type="button" data-inema-journey-open class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100" aria-label="Abrir minha jornada">
+          <button type="button" data-ARCKHÉ-journey-open class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100" aria-label="Abrir minha jornada">
             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 19V8m6 11V4m6 15v-7m4 7H2"/></svg>
-            <span data-inema-journey-badge class="inema-journey-badge" data-count="0"></span>
+            <span data-ARCKHÉ-journey-badge class="ARCKHÉ-journey-badge" data-count="0"></span>
           </button>
           <div class="relative">
-            <button type="button" data-inema-appearance-toggle="[data-inema-appearance]" aria-expanded="false" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600" aria-label="Ajustar aparência"><svg class="w-5 h-5 text-neutral-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z"/></svg></button>
-            <div data-inema-appearance class="inema-appearance-pop right-0 mt-3"><p class="text-sm font-semibold mb-2">Tema</p><div class="inema-segment"><button data-inema-set-theme="inema-dark">Escuro</button><button data-inema-set-theme="claro">Claro</button><button data-inema-set-theme="sepia">Sépia</button><button data-inema-set-theme="foco">Foco</button><button data-inema-set-theme="contraste">Contraste</button></div><p class="text-sm font-semibold mt-4 mb-2">Tamanho</p><div class="inema-segment"><button data-inema-set-fontscale="100">A</button><button data-inema-set-fontscale="112">A+</button><button data-inema-set-fontscale="125">A++</button></div></div>
+            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600" aria-label="Ajustar aparência"><svg class="w-5 h-5 text-neutral-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z"/></svg></button>
+            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop right-0 mt-3"><p class="text-sm font-semibold mb-2">Tema</p><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button><button data-ARCKHÉ-set-theme="claro">Claro</button><button data-ARCKHÉ-set-theme="sepia">Sépia</button><button data-ARCKHÉ-set-theme="foco">Foco</button><button data-ARCKHÉ-set-theme="contraste">Contraste</button></div><p class="text-sm font-semibold mt-4 mb-2">Tamanho</p><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100">A</button><button data-ARCKHÉ-set-fontscale="112">A+</button><button data-ARCKHÉ-set-fontscale="125">A++</button></div></div>
           </div>
           <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600" aria-label="Alternar tema claro e escuro"><svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/></svg><svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm3 1h-1a1 1 0 110-2h1a1 1 0 110 2z"/></svg></button>
         </div>
@@ -126,7 +126,7 @@
   </nav>
 
   <main id="conteudo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-16">
-    <nav aria-label="Breadcrumb" class="text-sm text-neutral-400 mb-8"><a href="https://inematds.github.io/webmcp-1-formacao/" class="hover:text-sky-400">Formaçêo WebMCP</a><span class="mx-2">/</span><span class="text-sky-400">Diagnóstico independente</span></nav>
+    <nav aria-label="Breadcrumb" class="text-sm text-neutral-400 mb-8"><a href="https://linnoff88-dev.github.io/arckhe-/" class="hover:text-sky-400">Formaçêo WebMCP</a><span class="mx-2">/</span><span class="text-sky-400">Diagnóstico independente</span></nav>
 
     <section id="scanner-layout" class="grid lg:grid-cols-[0.82fr_1.18fr] gap-10 lg:gap-14 items-start">
       <div class="lg:col-start-1 lg:row-start-1">
@@ -218,7 +218,7 @@
 	          <section class="p-6 sm:p-8 border-b border-dark-600"><h2 class="text-xl font-bold">Plano de correçêo</h2><p class="text-sm text-neutral-400 mt-2">Primeiro os bloqueadores e ajustes de maior impacto.</p><ol id="recommendation-list" class="mt-4"></ol></section>
 	          <section class="p-6 sm:p-8 border-b border-dark-600"><h2 class="text-xl font-bold">Evidências por dimensêo</h2><div id="finding-list" class="mt-3"></div></section>
 	          <section class="p-6 sm:p-8 border-b border-dark-600"><h2 class="text-xl font-bold">Ferramentas WebMCP observadas</h2><div id="tool-list" class="mt-3"></div></section>
-	          <section class="p-6 sm:p-8 border-b border-dark-600"><h2 class="text-xl font-bold">Cursos indicados para este diagnóstico</h2><p class="text-sm text-neutral-400 mt-2">O relatório conecta cada lacuna ao próximo aprendizado no ecossistema INEMA.</p><div id="education-list" class="mt-4"></div></section>
+	          <section class="p-6 sm:p-8 border-b border-dark-600"><h2 class="text-xl font-bold">Cursos indicados para este diagnóstico</h2><p class="text-sm text-neutral-400 mt-2">O relatório conecta cada lacuna ao próximo aprendizado no ecossistema ARCKHÉ.</p><div id="education-list" class="mt-4"></div></section>
 	          <section class="p-6 sm:p-8 border-b border-dark-600"><div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="text-xl font-bold">Próximos scanners avançados</h2><span class="text-xs text-amber-400">planejados na formaçêo</span></div><p class="text-sm text-neutral-400 mt-2">O scan rápido indica a direçêo; cada fase aprofundará um tipo de validaçêo.</p><div id="advanced-scanner-list" class="mt-4"></div></section>
 	          <div class="p-6 sm:p-8 flex flex-col sm:flex-row justify-start gap-3"><button id="download-report" type="button" class="px-5 py-3 rounded-xl bg-primary text-gray-950 font-bold hover:bg-yellow-300">Baixar relatório JSON</button><button id="new-analysis" type="button" class="px-5 py-3 rounded-xl border border-dark-600 bg-dark-700 font-semibold hover:bg-dark-600">Nova análise</button></div>
         </div>
@@ -239,7 +239,7 @@
     </section>
   </main>
 
-  <footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between gap-3 text-sm text-neutral-400"><p>WebMCP Readiness · diagnóstico passivo, nêo certificaçêo de segurança. Publicado por <a href="https://inema.club" class="text-sky-400 hover:text-sky-300" rel="author">INEMA.CLUB</a> · atualizado em <time datetime="2026-09-02">2 de setembro de 2026</time>.</p><a href="https://inema.club" target="_blank" rel="noreferrer" class="text-sky-400 hover:text-sky-300">INEMA.CLUB</a></div></footer>
+  <footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between gap-3 text-sm text-neutral-400"><p>WebMCP Readiness · diagnóstico passivo, nêo certificaçêo de segurança. Publicado por <a href="https://ARCKHÉ AI" class="text-sky-400 hover:text-sky-300" rel="author">ARCKHÉ AI</a> · atualizado em <time datetime="2026-09-02">2 de setembro de 2026</time>.</p><a href="https://ARCKHÉ AI" target="_blank" rel="noreferrer" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a></div></footer>
 
   <script>
     function toggleTopic(button) { var panel = document.getElementById(button.getAttribute('aria-controls')); var expanded = button.getAttribute('aria-expanded') === 'true'; button.setAttribute('aria-expanded', String(!expanded)); if (panel) panel.classList.toggle('active', !expanded); }
@@ -251,6 +251,6 @@
   </script>
   <script src="./assets/learn.js"></script>
   <script src="./readiness.js"></script>
-  <script>document.addEventListener('DOMContentLoaded', function () { if (window.INEMA) INEMA.init(); });</script>
+  <script>document.addEventListener('DOMContentLoaded', function () { if (window.ARCKHÉ) ARCKHÉ.init(); });</script>
 </body>
 </html>

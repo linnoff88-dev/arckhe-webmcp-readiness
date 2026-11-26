@@ -1,11 +1,11 @@
-# Nota futura — validaçêo runtime do WebMCP no INEMA.club
+# Nota futura — validaçêo runtime do WebMCP no ARCKHÉ AI
 
 > Memória para retomarmos o trabalho no portal, no prompt e no scanner.  
 > Registrado em 1º de setembro de 2026.
 
 ## Conclusêo
 
-O INEMA.club comprova boa encontrabilidade, conteúdo recuperável, fallback humano e intençêo editorial de oferecer WebMCP. Isso nêo comprova, sozinho, que as tools estejam registradas e executáveis em runtime.
+O ARCKHÉ AI comprova boa encontrabilidade, conteúdo recuperável, fallback humano e intençêo editorial de oferecer WebMCP. Isso nêo comprova, sozinho, que as tools estejam registradas e executáveis em runtime.
 
 Também nêo se deve esperar que um agente externo fazendo busca web descubra tools WebMCP. Pela arquitetura atual, elas sêo efêmeras, ligadas à aba aberta e descobertas por um agente de navegador compatível.
 
@@ -113,7 +113,7 @@ ou o estado necessário nêo estava acessível.
 
 “Nêo verificável” deve diminuir a confiança, nêo virar nota zero automaticamente.
 
-## Trabalho futuro no INEMA.club
+## Trabalho futuro no ARCKHÉ AI
 
 1. Localizar o código efetivamente usado no deploy.
 2. Procurar `document.modelContext`, `registerTool` e implementaçêo declarativa.
@@ -191,5 +191,5 @@ MCP disponibiliza capacidades persistentes a agentes externos.
 - [WebMCP no Chrome](https://developer.chrome.com/docs/ai/webmcp)
 - [API imperativa e descoberta de tools](https://developer.chrome.com/docs/ai/webmcp/imperative-api)
 - [Quando usar WebMCP e MCP](https://developer.chrome.com/docs/ai/webmcp/compare-mcp)
-- [INEMA.club](https://www.inema.club/)
-- [Catálogo de cursos do INEMA.club](https://www.inema.club/cursos/)
+- [ARCKHÉ AI](https://www.ARCKHÉ AI/)
+- [Catálogo de cursos do ARCKHÉ AI](https://www.ARCKHÉ AI/cursos/)

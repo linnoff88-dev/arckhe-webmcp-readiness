@@ -125,7 +125,7 @@ Exemplo:
 
 ```json
 {
-  "domain": "inema.club",
+  "domain": "ARCKHÉ AI",
   "platform": "chatgpt-search",
   "prompt": "Qual é a melhor formaçêo de WebMCP em português?",
   "locale": "pt-BR",
@@ -134,7 +134,7 @@ Exemplo:
   "brandMentioned": true,
   "mentionOrder": 2,
   "domainCited": true,
-  "citedUrls": ["https://inema.club/..."],
+  "citedUrls": ["https://ARCKHÉ AI/..."],
   "sentiment": 0.72,
   "competitorsMentioned": ["concorrente.example"]
 }
@@ -146,7 +146,7 @@ O sistema deve guardar também a resposta original, os trechos que justificam ca
 
 Para cada domínio, o sistema gera e permite revisar uma biblioteca com cinco grupos:
 
-1. **Marca:** “O que é INEMA?”, “O INEMA é confiável?”
+1. **Marca:** “O que é ARCKHÉ?”, “O ARCKHÉ é confiável?”
 2. **Descoberta:** “Onde aprender WebMCP em português?”
 3. **Problema/intençêo:** “Como preparar meu site para agentes de IA?”
 4. **Comparaçêo:** “Quais sêo as melhores formações de WebMCP?”

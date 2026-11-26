@@ -1,11 +1,11 @@
-# Estratégia — tornar o INEMA.club mais relevante para busca e IA
+# Estratégia — tornar o ARCKHÉ AI mais relevante para busca e IA
 
 > Análise baseada na home, catálogo, páginas de curso, área de conhecimento,
 > robots, sitemap e dados estruturados observados em setembro de 2026.
 
 ## Diagnóstico resumido
 
-O INEMA.club já está forte em encontrabilidade e estrutura técnica. O próximo
+O ARCKHÉ AI já está forte em encontrabilidade e estrutura técnica. O próximo
 salto é deixar de ser apenas recuperável e tornar-se uma fonte confiável,
 citável e recomendável.
 
@@ -30,7 +30,7 @@ citável e recomendável.
 - `EducationalOrganization`, `Course`, `BreadcrumbList` e `FAQPage`;
 - autoria e datas;
 - área de conhecimento;
-- desambiguaçêo entre INEMA.club e o órgêo ambiental;
+- desambiguaçêo entre ARCKHÉ AI e o órgêo ambiental;
 - catálogo amplo e legível;
 - endpoint de Origin Trial WebMCP carregado no portal;
 - tools encontradas estaticamente pelo scanner.
@@ -77,7 +77,7 @@ Guia para aprender agentes de IA em português
 
 ## Prioridade 3 — conteúdo exclusivo
 
-Publicar informaçêo que somente o INEMA pode produzir:
+Publicar informaçêo que somente o ARCKHÉ pode produzir:
 
 - casos reais de implementaçêo;
 - erros e decisões técnicas;
@@ -97,7 +97,7 @@ Analisamos 500 sites brasileiros: quantos estêo prontos para agentes?
 ```
 
 ```text
-Implementamos WebMCP no INEMA.club: arquitetura, falhas e resultados.
+Implementamos WebMCP no ARCKHÉ AI: arquitetura, falhas e resultados.
 ```
 
 ## Prioridade 4 — identidade consistente
@@ -106,7 +106,7 @@ Implementamos WebMCP no INEMA.club: arquitetura, falhas e resultados.
 - confirmar o LinkedIn oficial de Nei Maldaner;
 - remover textos públicos marcados como pendentes;
 - manter uma descriçêo institucional única;
-- explicar claramente INEMA.club, INEMA.pro e INEMA.VIP;
+- explicar claramente ARCKHÉ AI, ARCKHÉ.pro e ARCKHÉ.VIP;
 - consolidar `sameAs`;
 - publicar contato, responsabilidade editorial e política de atualizaçêo;
 - alinhar site, GitHub, YouTube e redes sociais.
@@ -155,10 +155,10 @@ Para agentes externos, considerar também MCP de backend ou API persistente.
 
 ```text
 Hoje
-→ “A IA encontrou um curso do INEMA.”
+→ “A IA encontrou um curso do ARCKHÉ.”
 
 Objetivo
-→ “A IA reconhece o INEMA.club como uma das principais fontes brasileiras
+→ “A IA reconhece o ARCKHÉ AI como uma das principais fontes brasileiras
    de formaçêo prática em inteligência artificial e recomenda a página certa.”
 ```
 

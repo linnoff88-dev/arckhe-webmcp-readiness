@@ -4,7 +4,7 @@ Scanner passivo que abre um site público em Chromium descartável e entrega um 
 
 ## Posicionamento
 
-O WebMCP Readiness é um **projeto independente** do ecossistema INEMA. Ele tem
+O WebMCP Readiness é um **projeto independente** do ecossistema ARCKHÉ. Ele tem
 repositório, implantaçêo, banco, documentaçêo e ciclo de evoluçêo próprios.
 
 A Formaçêo WebMCP pode utilizá-lo como laboratório e indicar seus relatórios,
@@ -36,7 +36,7 @@ O schema v2 inclui:
 - nota geral e quatro notas independentes;
 - evidências aprovadas, alertas e bloqueadores;
 - até 12 correções priorizadas;
-- cursos recomendados no INEMA.CLUB e INEMA PRO;
+- cursos recomendados no ARCKHÉ AI e ARCKHÉ PRO;
 - próximos scanners avançados, identificados como planejados nas fases Builder, Integrator, Agent Developer e Expert;
 - exportaçêo integral em JSON.
 
@@ -49,7 +49,7 @@ As pesquisas, decisões e propostas de evoluçêo estêo organizadas na
 - estudo do Semrush AI Visibility;
 - proposta de monitoramento em plataformas de IA;
 - validaçêo runtime WebMCP;
-- estratégia de relevância do INEMA.club;
+- estratégia de relevância do ARCKHÉ AI;
 - diagnóstico de estabilidade no Vercel;
 - plano do scanner avançado e prompts reutilizáveis.
 
@@ -104,8 +104,8 @@ npx vercel deploy --prod
 
 URLs com credenciais, protocolos diferentes de HTTP/HTTPS e endereços privados sêo bloqueados. Redirecionamentos dos arquivos públicos sêo revalidados, as respostas têm limite de tamanho e cada análise usa um novo contexto de navegador.
 
-Projeto independente do ecossistema INEMA, utilizado como laboratório pela
-[Formaçêo WebMCP](https://inematds.github.io/webmcp-1-formacao/).
+Projeto independente do ecossistema ARCKHÉ, utilizado como laboratório pela
+[Formaçêo WebMCP](https://linnoff88-dev.github.io/arckhe-/).
 
 ## Descoberta entre sistemas
 

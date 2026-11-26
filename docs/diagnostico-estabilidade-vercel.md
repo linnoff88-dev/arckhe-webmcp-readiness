@@ -22,11 +22,11 @@ page.waitForTimeout: Target page, context or browser has been closed
 - a página pública respondeu HTTP 200;
 - JavaScript e CSS responderam HTTP 200;
 - o formulário enviou `POST /api/readiness`;
-- a API inicialmente analisou `https://www.inema.club/` em aproximadamente quatro segundos;
+- a API inicialmente analisou `https://www.ARCKHÉ AI/` em aproximadamente quatro segundos;
 - os três exemplos públicos também responderam com sucesso;
 - após análises próximas ou simultâneas, o Chromium serverless começou a falhar por recursos insuficientes;
 - uma nova chamada direta passou a reproduzir o mesmo erro;
-- localmente, o mesmo código analisou o INEMA.club em aproximadamente três segundos;
+- localmente, o mesmo código analisou o ARCKHÉ AI em aproximadamente três segundos;
 - os 17 testes automatizados passaram;
 - a gravaçêo no banco está isolada e nêo impede a entrega do relatório.
 

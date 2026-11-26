@@ -1,24 +1,24 @@
 {
   "schema_version": "1.0",
-  "id": "inema.webmcp-readiness",
+  "id": "ARCKHÉ.webmcp-readiness",
   "name": "WebMCP Readiness",
-  "url": "https://webmcp.inema.pro/",
+  "url": "https://webmcp.ARCKHÉ.pro/",
   "languages": [
     "pt-BR"
   ],
   "access": "public",
   "description": "Scanner passivo de sites públicos com evidências de WebMCP, SEO, GEO e AEO.",
   "discovery": {
-    "llms": "https://webmcp.inema.pro/llms.txt",
-    "robots": "https://webmcp.inema.pro/robots.txt",
+    "llms": "https://webmcp.ARCKHÉ.pro/llms.txt",
+    "robots": "https://webmcp.ARCKHÉ.pro/robots.txt",
     "sitemaps": [
-      "https://webmcp.inema.pro/sitemap.xml"
+      "https://webmcp.ARCKHÉ.pro/sitemap.xml"
     ]
   },
   "related_systems": [
     {
-      "id": "inema.portal",
-      "url": "https://www.inema.club/",
+      "id": "ARCKHÉ.portal",
+      "url": "https://www.ARCKHÉ AI/",
       "languages": [
         "pt-BR",
         "en",
@@ -26,8 +26,8 @@
       ]
     },
     {
-      "id": "inema.news",
-      "url": "https://news.inema.pro/",
+      "id": "ARCKHÉ.news",
+      "url": "https://news.ARCKHÉ.pro/",
       "languages": [
         "pt-BR",
         "en",
@@ -35,8 +35,8 @@
       ]
     },
     {
-      "id": "inema.eventos",
-      "url": "https://eventos.inema.pro/",
+      "id": "ARCKHÉ.eventos",
+      "url": "https://eventos.ARCKHÉ.pro/",
       "languages": [
         "pt-BR",
         "en",
@@ -44,8 +44,8 @@
       ]
     },
     {
-      "id": "inema.cerebro-vip",
-      "url": "https://cvip.inema.pro/",
+      "id": "ARCKHÉ.cerebro-vip",
+      "url": "https://cvip.ARCKHÉ.pro/",
       "access": "subscription"
     }
   ],
@@ -53,6 +53,6 @@
     "status": "not_declared",
     "runtime_verified": false
   },
-  "manifest_note": "Manifesto de descoberta próprio do INEMA; nêo é um registro de ferramentas WebMCP.",
-  "repository": "https://github.com/inematds/webmcp-readiness"
+  "manifest_note": "Manifesto de descoberta próprio do ARCKHÉ; nêo é um registro de ferramentas WebMCP.",
+  "repository": "https://github.com/linnoff88-dev/webmcp-readiness"
 }
