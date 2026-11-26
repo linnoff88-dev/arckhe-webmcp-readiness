@@ -4,39 +4,39 @@
 
 Complementar o scan rápido do `webmcp.inema.pro` com um worker em VPS capaz de
 auditar páginas renderizadas, bundles JavaScript externos e, quando o navegador
-permitir, ferramentas WebMCP imperativas em tempo de execução.
+permitir, ferramentas WebMCP imperativas em tempo de execuçêo.
 
-O scan atual da Vercel continua sendo a primeira camada. A VPS não o substitui:
+O scan atual da Vercel continua sendo a primeira camada. A VPS nêo o substitui:
 ela executa o modo aprofundado de forma assíncrona.
 
 ## Por que usar uma VPS
 
-- Fixar e atualizar conscientemente a versão do Chrome, Chrome for Testing ou
+- Fixar e atualizar conscientemente a versêo do Chrome, Chrome for Testing ou
   Brave usada na auditoria.
 - Executar scans mais longos, com limites próprios de CPU, memória e tempo.
 - Percorrer um conjunto limitado de URLs do sitemap.
-- Baixar e analisar scripts externos que não aparecem em `script.textContent`.
+- Baixar e analisar scripts externos que nêo aparecem em `script.textContent`.
 - Manter fila de trabalhos, screenshots, traces e evidências do resultado.
-- Separar a navegação passiva da execução controlada de ferramentas.
+- Separar a navegaçêo passiva da execuçêo controlada de ferramentas.
 
-Uma VPS, por si só, não garante suporte ao WebMCP. O suporte depende também do
-navegador, da versão, das flags ou do origin trial e do contexto da página.
+Uma VPS, por si só, nêo garante suporte ao WebMCP. O suporte depende também do
+navegador, da versêo, das flags ou do origin trial e do contexto da página.
 
 ## Arquitetura proposta
 
 1. `POST /api/scans` valida a URL e cria um trabalho.
 2. Uma fila entrega o trabalho a um worker isolado.
 3. O worker faz a auditoria estática e a auditoria no navegador.
-4. O resultado é persistido com versão do scanner e do navegador.
-5. `GET /api/scans/:id` devolve estado, pontuação e evidências.
-6. A interface atual consulta o trabalho até sua conclusão.
+4. O resultado é persistido com versêo do scanner e do navegador.
+5. `GET /api/scans/:id` devolve estado, pontuaçêo e evidências.
+6. A interface atual consulta o trabalho até sua conclusêo.
 
 ### Camadas da auditoria
 
 **Passiva rápida**
 
 - HTTP, redirects, headers, robots, sitemap, metadados e HTML.
-- Continua adequada à Vercel e não executa ferramentas.
+- Continua adequada à Vercel e nêo executa ferramentas.
 
 **Estática aprofundada**
 
@@ -52,11 +52,11 @@ navegador, da versão, das flags ou do origin trial e do contexto da página.
 - Coleta ferramentas declarativas e imperativas.
 - Valida nomes, descrições, schemas, cancelamento e erros.
 
-**Execução controlada**
+**Execuçêo controlada**
 
-- Desabilitada por padrão.
+- Desabilitada por padrêo.
 - Executa automaticamente apenas ferramentas inequivocamente somente leitura.
-- Ferramentas mutáveis ou críticas exigem ambiente de teste e autorização
+- Ferramentas mutáveis ou críticas exigem ambiente de teste e autorizaçêo
   explícita.
 
 ## Segurança obrigatória
@@ -64,25 +64,25 @@ navegador, da versão, das flags ou do origin trial e do contexto da página.
 - Bloquear localhost, redes privadas, link-local, metadados de nuvem e DNS
   rebinding antes e durante redirects.
 - Usar contexto de navegador novo por scan e processo ou contêiner descartável.
-- Limitar páginas, redirects, bytes, downloads, CPU, memória e duração.
-- Não reutilizar cookies, credenciais ou armazenamento entre clientes.
+- Limitar páginas, redirects, bytes, downloads, CPU, memória e duraçêo.
+- Nêo reutilizar cookies, credenciais ou armazenamento entre clientes.
 - Restringir saída de rede e tipos de arquivo quando possível.
-- Manter downloads desativados e não aceitar certificados inválidos.
+- Manter downloads desativados e nêo aceitar certificados inválidos.
 - Redigir tokens, cookies e dados pessoais dos logs e traces.
 
 ## Critério de capacidade da VPS
 
-Configuração inicial recomendada para um worker concorrente:
+Configuraçêo inicial recomendada para um worker concorrente:
 
 - Linux `x86_64` ou uma imagem de navegador compatível com a arquitetura usada.
 - 2 vCPU.
 - 4 GiB de RAM.
 - 20 GiB livres em disco.
-- Espaço adequado em `/dev/shm` ou configuração explícita do contêiner.
+- Espaço adequado em `/dev/shm` ou configuraçêo explícita do contêiner.
 - Node.js LTS, Docker e HTTPS de saída funcionando.
-- Chrome/Chrome for Testing na versão exigida pelo WebMCP testado.
+- Chrome/Chrome for Testing na versêo exigida pelo WebMCP testado.
 
-Esses valores são ponto de partida, não prova de suporte. A prova é o teste de
+Esses valores sêo ponto de partida, nêo prova de suporte. A prova é o teste de
 runtime descrito abaixo.
 
 ## Como validar a VPS
@@ -103,10 +103,10 @@ google-chrome --version || chromium --version || chromium-browser --version
 curl -I https://www.inema.club/
 ```
 
-Interpretação:
+Interpretaçêo:
 
 - Falta de Node, Docker ou Chrome significa apenas que o runtime ainda precisa
-  ser instalado; não prova incompatibilidade da VPS.
+  ser instalado; nêo prova incompatibilidade da VPS.
 - Menos de 4 GiB de RAM recomenda limitar a concorrência a um scan por vez.
 - Um `/dev/shm` muito pequeno pode causar encerramentos inesperados do Chrome.
 - O acesso HTTPS deve funcionar sem ignorar erros de certificado.
@@ -131,11 +131,11 @@ O resultado esperado para uma VPS apta é:
 - `page.secureContext: true`.
 - Pelo menos a ferramenta declarativa `buscar_cursos` encontrada no DOM.
 - `runtime.modelContext: true` na passagem experimental.
-- `runtime.getTools: true` e ferramentas retornadas quando a implementação do
-  navegador disponibilizar essa função.
+- `runtime.getTools: true` e ferramentas retornadas quando a implementaçêo do
+  navegador disponibilizar essa funçêo.
 
 Se o navegador abre, mas `modelContext` continua `false`, a infraestrutura da
-VPS está apta e o bloqueio está na versão/configuração do navegador. WebMCP está
+VPS está apta e o bloqueio está na versêo/configuraçêo do navegador. WebMCP está
 em origin trial no Chrome 149 e também pode ser habilitado localmente em
 `chrome://flags/#enable-webmcp-testing`.
 
@@ -143,10 +143,10 @@ em origin trial no Chrome 149 e também pode ser habilitado localmente em
 
 | Infraestrutura | API normal | API experimental | Diagnóstico |
 | --- | --- | --- | --- |
-| Falha | — | — | Corrigir instalação, bibliotecas, sandbox ou recursos da VPS. |
-| Passa | Não | Sim | VPS apta; suporte disponível apenas no modo experimental/origin trial. |
+| Falha | — | — | Corrigir instalaçêo, bibliotecas, sandbox ou recursos da VPS. |
+| Passa | Nêo | Sim | VPS apta; suporte disponível apenas no modo experimental/origin trial. |
 | Passa | Sim | Sim | VPS apta e site/navegador com suporte real habilitado. |
-| Passa | Não | Não | VPS apta, mas navegador errado, antigo ou sem a feature. |
+| Passa | Nêo | Nêo | VPS apta, mas navegador errado, antigo ou sem a feature. |
 
 ### 4. Resultado observado neste servidor em 30/08/2026
 
@@ -158,20 +158,20 @@ em origin trial no Chrome 149 e também pode ser habilitado localmente em
 - Modo experimental com `--enable-features=WebMCP`:
   `document.modelContext` e `getTools()` disponíveis; oito ferramentas do INEMA
   retornadas.
-- O binário `@sparticuz/chromium` 149 presente no projeto é `x86-64` e não pode
+- O binário `@sparticuz/chromium` 149 presente no projeto é `x86-64` e nêo pode
   ser executado neste host ARM64. Na VPS ARM64, o worker deve usar o Chromium
   nativo ARM64 ou uma imagem de contêiner construída para ARM64.
 
-Conclusão: este servidor tem capacidade para o scanner avançado. O requisito é
-selecionar um navegador cuja arquitetura corresponda à VPS; não reutilizar
+Conclusêo: este servidor tem capacidade para o scanner avançado. O requisito é
+selecionar um navegador cuja arquitetura corresponda à VPS; nêo reutilizar
 automaticamente o binário serverless x86-64 da Vercel.
 
-## Fases de implementação
+## Fases de implementaçêo
 
 ### Fase 1 — worker seguro e observabilidade
 
 - API assíncrona, fila, worker isolado e relatório versionado.
-- Proteção SSRF e limites de recursos.
+- Proteçêo SSRF e limites de recursos.
 - Screenshot, console, requests, redirects e tempos.
 
 ### Fase 2 — crawl e análise estática
@@ -182,21 +182,21 @@ automaticamente o binário serverless x86-64 da Vercel.
 
 ### Fase 3 — runtime experimental
 
-- Imagem de navegador fixada e matriz por versão.
+- Imagem de navegador fixada e matriz por versêo.
 - `document.modelContext`, `getTools()` e DevTools Protocol quando disponíveis.
-- Comparação entre resultado estático, declarativo e runtime.
+- Comparaçêo entre resultado estático, declarativo e runtime.
 
-### Fase 4 — execução segura
+### Fase 4 — execuçêo segura
 
-- Ambiente de teste, classificação de risco e política de consentimento.
-- Execução somente leitura por padrão.
+- Ambiente de teste, classificaçêo de risco e política de consentimento.
+- Execuçêo somente leitura por padrêo.
 - Auditoria completa de entradas, saídas e efeitos observados.
 
-## Definição de pronto
+## Definiçêo de pronto
 
 - O scanner nunca acessa destinos privados ou metadados da infraestrutura.
 - Cada finding aponta para evidência reproduzível.
-- O relatório informa navegador, versão, flags, URL final e horário.
+- O relatório informa navegador, versêo, flags, URL final e horário.
 - A ausência de `document.modelContext` é diferenciada de falha da VPS.
 - O scan rápido continua funcionando se a VPS estiver indisponível.
 - Os testes usam páginas seguras conhecidas antes de aceitar URLs públicas.
@@ -204,21 +204,21 @@ automaticamente o binário serverless x86-64 da Vercel.
 ## Referências oficiais
 
 - [WebMCP no Chrome](https://developer.chrome.com/docs/ai/webmcp)
-- [Status de implementação por navegador](https://github.com/webmachinelearning/webmcp/blob/main/implementation-status.md)
-- [Especificação WebMCP](https://webmachinelearning.github.io/webmcp/)
+- [Status de implementaçêo por navegador](https://github.com/webmachinelearning/webmcp/blob/main/implementation-status.md)
+- [Especificaçêo WebMCP](https://webmachinelearning.github.io/webmcp/)
 
 
-## Aceite por tarefa — atualização de 24/09/2026
+## Aceite por tarefa — atualizaçêo de 24/09/2026
 
-Além da existência e descoberta de ferramentas, o modo futuro de execução controlada deve verificar uma jornada completa em ambiente autorizado:
+Além da existência e descoberta de ferramentas, o modo futuro de execuçêo controlada deve verificar uma jornada completa em ambiente autorizado:
 
 - Definir estado inicial, pedido, IDs esperados e efeitos permitidos.
-- Encadear consulta, filtro, alteração reversível e consulta do estado final.
+- Encadear consulta, filtro, alteraçêo reversível e consulta do estado final.
 - Conferir que o retorno estruturado corresponde à interface; repetir a chamada para verificar duplicações.
-- Registrar entradas, saídas, duração, erros, cancelamento e alterações parciais.
-- Separar ensaio determinístico de callbacks, automação de controles e avaliação por modelo de IA. Só registrar tokens/custo quando medidos no provedor.
-- Comparar a mesma tarefa e o mesmo estado inicial; não declarar ganho de desempenho apenas por contar ferramentas.
+- Registrar entradas, saídas, duraçêo, erros, cancelamento e alterações parciais.
+- Separar ensaio determinístico de callbacks, automaçêo de controles e avaliaçêo por modelo de IA. Só registrar tokens/custo quando medidos no provedor.
+- Comparar a mesma tarefa e o mesmo estado inicial; nêo declarar ganho de desempenho apenas por contar ferramentas.
 
-O laboratório da formação em `https://inematds.github.io/webmcp-2-builder/labs/jornada-estudos.html` oferece uma jornada fictícia e reversível. Seu roteiro local não é um agente nem prova suporte nativo.
+O laboratório da formaçêo em `https://inematds.github.io/webmcp-2-builder/labs/jornada-estudos.html` oferece uma jornada fictícia e reversível. Seu roteiro local nêo é um agente nem prova suporte nativo.
 
-O scanner passivo permanece sem executar ferramentas. O extrator estático preserva os quatro hints do draft de 17/09/2026 (`readOnlyHint`, `untrustedContentHint`, `consequentialHint`, `debugging`), como indícios heurísticos, não como garantia de comportamento ou autorização. A execução futura não pode confiar somente em `readOnlyHint` para autorizar chamadas.
+O scanner passivo permanece sem executar ferramentas. O extrator estático preserva os quatro hints do draft de 17/09/2026 (`readOnlyHint`, `untrustedContentHint`, `consequentialHint`, `debugging`), como indícios heurísticos, nêo como garantia de comportamento ou autorizaçêo. A execuçêo futura nêo pode confiar somente em `readOnlyHint` para autorizar chamadas.

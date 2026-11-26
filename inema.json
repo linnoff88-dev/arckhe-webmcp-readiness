@@ -53,6 +53,6 @@
     "status": "not_declared",
     "runtime_verified": false
   },
-  "manifest_note": "Manifesto de descoberta próprio do INEMA; não é um registro de ferramentas WebMCP.",
+  "manifest_note": "Manifesto de descoberta próprio do INEMA; nêo é um registro de ferramentas WebMCP.",
   "repository": "https://github.com/inematds/webmcp-readiness"
 }

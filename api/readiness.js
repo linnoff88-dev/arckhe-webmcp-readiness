@@ -16,7 +16,7 @@ function send(response, statusCode, body) {
 async function readBody(request) {
   if (request.body && typeof request.body === "object") {
     if (Buffer.byteLength(JSON.stringify(request.body)) > 32_000) {
-      throw new InputError("A solicitação excede o limite permitido.");
+      throw new InputError("A solicitaçêo excede o limite permitido.");
     }
     return request.body;
   }
@@ -24,7 +24,7 @@ async function readBody(request) {
   let size = 0;
   for await (const chunk of request) {
     size += chunk.length;
-    if (size > 32_000) throw new InputError("A solicitação excede o limite permitido.");
+    if (size > 32_000) throw new InputError("A solicitaçêo excede o limite permitido.");
     chunks.push(chunk);
   }
   return JSON.parse(Buffer.concat(chunks).toString("utf8") || "{}");
@@ -33,7 +33,7 @@ async function readBody(request) {
 export default async function handler(request, response) {
   if (request.method !== "POST") {
     response.setHeader("allow", "POST");
-    send(response, 405, { ok: false, error: "Método não permitido." });
+    send(response, 405, { ok: false, error: "Método nêo permitido." });
     return;
   }
 

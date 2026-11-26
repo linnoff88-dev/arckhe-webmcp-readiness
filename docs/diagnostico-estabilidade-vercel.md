@@ -1,17 +1,17 @@
 # Diagnóstico — estabilidade do scanner no Vercel
 
 > Incidente reproduzido em 1º de setembro de 2026.  
-> Correção ainda não implementada.
+> Correçêo ainda nêo implementada.
 
 ## Sintoma
 
-O formulário envia corretamente a solicitação, mas algumas análises terminam com:
+O formulário envia corretamente a solicitaçêo, mas algumas análises terminam com:
 
 ```text
 page.goto: net::ERR_INSUFFICIENT_RESOURCES
 ```
 
-Em outra reprodução, o processo retornou:
+Em outra reproduçêo, o processo retornou:
 
 ```text
 page.waitForTimeout: Target page, context or browser has been closed
@@ -28,23 +28,23 @@ page.waitForTimeout: Target page, context or browser has been closed
 - uma nova chamada direta passou a reproduzir o mesmo erro;
 - localmente, o mesmo código analisou o INEMA.club em aproximadamente três segundos;
 - os 17 testes automatizados passaram;
-- a gravação no banco está isolada e não impede a entrega do relatório.
+- a gravaçêo no banco está isolada e nêo impede a entrega do relatório.
 
 ## Diagnóstico
 
-A interface e as regras do scanner estão operacionais. A falha ocorre na camada
-de navegador dentro da função serverless.
+A interface e as regras do scanner estêo operacionais. A falha ocorre na camada
+de navegador dentro da funçêo serverless.
 
-Cada requisição inicia um Chromium completo. Não há fila, limite global de
-concorrência ou tratamento específico para saturação. Invocações próximas podem
+Cada requisiçêo inicia um Chromium completo. Nêo há fila, limite global de
+concorrência ou tratamento específico para saturaçêo. Invocações próximas podem
 competir por memória, processos e conexões no ambiente do Vercel.
 
 ## Problema secundário
 
-O handler converte qualquer exceção em HTTP 400. Saturação de infraestrutura não
+O handler converte qualquer exceçêo em HTTP 400. Saturaçêo de infraestrutura nêo
 é erro do usuário e deveria retornar HTTP 503.
 
-## Correção proposta
+## Correçêo proposta
 
 1. Limitar a concorrência por instância.
 2. Bloquear imagens, mídia, fontes, CSS e analytics quando dispensáveis.
@@ -53,8 +53,8 @@ O handler converte qualquer exceção em HTTP 400. Saturação de infraestrutura
 5. Adicionar rate limit e fila.
 6. Medir memória, tempo e fase da falha.
 7. Garantir cleanup de página, contexto e navegador.
-8. Avaliar memória maior para a função.
-9. Oferecer fallback HTML quando Chromium não estiver disponível.
+8. Avaliar memória maior para a funçêo.
+9. Oferecer fallback HTML quando Chromium nêo estiver disponível.
 10. Mover o scanner avançado para worker/VPS.
 
 ## Arquitetura recomendada
@@ -67,9 +67,9 @@ capacidade do servidor.
 
 - 100 scans sequenciais sem vazamento observável;
 - teste de concorrência compatível com o limite definido;
-- erro de saturação devolvido como 503;
-- recuperação automática após erro transitório;
-- p95 de duração registrado;
-- nenhum processo Chromium órfão;
+- erro de saturaçêo devolvido como 503;
+- recuperaçêo automática após erro transitório;
+- p95 de duraçêo registrado;
+- nenhum processo Chromium órfêo;
 - relatório entregue mesmo quando a persistência estiver indisponível.
 

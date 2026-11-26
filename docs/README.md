@@ -1,14 +1,14 @@
 # Base de conhecimento — WebMCP Readiness
 
 Esta pasta reúne as decisões, pesquisas e planos para evoluir o WebMCP
-Readiness como produto independente. A Formação WebMCP pode utilizar o scanner
-como laboratório, mas não controla seu desenvolvimento ou publicação.
+Readiness como produto independente. A Formaçêo WebMCP pode utilizar o scanner
+como laboratório, mas nêo controla seu desenvolvimento ou publicaçêo.
 
 ## Comece por aqui
 
 1. [Memória e roadmap do produto](./memoria-e-roadmap-do-produto.md)
 2. [Relatório Semrush e monitoramento em plataformas de IA](./relatorio-semrush-e-monitoramento-ia.md)
-3. [Validação runtime do WebMCP no INEMA.club](./nota-validacao-runtime-webmcp-inema.md)
+3. [Validaçêo runtime do WebMCP no INEMA.club](./nota-validacao-runtime-webmcp-inema.md)
 4. [Estratégia de relevância do INEMA.club](./estrategia-relevancia-inema.md)
 5. [Diagnóstico de estabilidade no Vercel](./diagnostico-estabilidade-vercel.md)
 6. [Plano do scanner WebMCP avançado](./plano-scanner-avancado.md)
@@ -17,7 +17,7 @@ como laboratório, mas não controla seu desenvolvimento ou publicação.
 ## Prompts reutilizáveis
 
 - [Aplicar WebMCP, SEO, AEO e GEO](./prompt-aplicar-webmcp-seo-aeo-geo.md)
-- [Versão em inglês](./reusable-prompt-webmcp-seo-aeo-geo-en.md)
+- [Versêo em inglês](./reusable-prompt-webmcp-seo-aeo-geo-en.md)
 
 ## Estado dos assuntos
 
@@ -26,13 +26,13 @@ como laboratório, mas não controla seu desenvolvimento ou publicação.
 | Scan rápido WebMCP, SEO, GEO e AEO | Implementado |
 | Cinco pontuações persistidas em Postgres | Implementado |
 | Descoberta estática de tools em bundles | Implementado |
-| Estabilização do Chromium no Vercel | Diagnóstico concluído; correção pendente; incidente reproduzido de novo em 2026-09-02 |
+| Estabilizaçêo do Chromium no Vercel | Diagnóstico concluído; correçêo pendente; incidente reproduzido de novo em 2026-09-02 |
 | Auditoria externa (scanner, prompt, relevância) | Concluída em 2026-09-02; correções P0 pendentes |
-| Estados confirmado/ausente/não verificável | Decidido; implementação pendente |
+| Estados confirmado/ausente/nêo verificável | Decidido; implementaçêo pendente |
 | Scanner runtime WebMCP | Planejado |
 | Crawler multipágina | Planejado |
 | Monitoramento de presença em plataformas de IA | Metodologia documentada |
-| Benchmark coletivo por setor | Visão futura |
+| Benchmark coletivo por setor | Visêo futura |
 
 ## Princípio central
 

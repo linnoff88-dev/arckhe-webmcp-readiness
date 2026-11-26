@@ -1,15 +1,15 @@
-# Nota futura — validação runtime do WebMCP no INEMA.club
+# Nota futura — validaçêo runtime do WebMCP no INEMA.club
 
 > Memória para retomarmos o trabalho no portal, no prompt e no scanner.  
 > Registrado em 1º de setembro de 2026.
 
-## Conclusão
+## Conclusêo
 
-O INEMA.club comprova boa encontrabilidade, conteúdo recuperável, fallback humano e intenção editorial de oferecer WebMCP. Isso não comprova, sozinho, que as tools estejam registradas e executáveis em runtime.
+O INEMA.club comprova boa encontrabilidade, conteúdo recuperável, fallback humano e intençêo editorial de oferecer WebMCP. Isso nêo comprova, sozinho, que as tools estejam registradas e executáveis em runtime.
 
-Também não se deve esperar que um agente externo fazendo busca web descubra tools WebMCP. Pela arquitetura atual, elas são efêmeras, ligadas à aba aberta e descobertas por um agente de navegador compatível.
+Também nêo se deve esperar que um agente externo fazendo busca web descubra tools WebMCP. Pela arquitetura atual, elas sêo efêmeras, ligadas à aba aberta e descobertas por um agente de navegador compatível.
 
-## Correção técnica
+## Correçêo técnica
 
 A API atual está associada a `document`:
 
@@ -17,7 +17,7 @@ A API atual está associada a `document`:
 document.modelContext
 ```
 
-Não usar `navigator.modelContext` como evidência principal.
+Nêo usar `navigator.modelContext` como evidência principal.
 
 O teste mínimo é:
 
@@ -26,7 +26,7 @@ const tools = await document.modelContext.getTools();
 console.log(tools);
 ```
 
-E a execução manual de uma tool descoberta:
+E a execuçêo manual de uma tool descoberta:
 
 ```js
 const [tool] = await document.modelContext.getTools();
@@ -37,11 +37,11 @@ const result = await document.modelContext.executeTool(
 );
 ```
 
-## Quatro conceitos que não devem ser confundidos
+## Quatro conceitos que nêo devem ser confundidos
 
 ### Existe
 
-A implementação está presente no código ou no deploy.
+A implementaçêo está presente no código ou no deploy.
 
 ### É registrada
 
@@ -49,11 +49,11 @@ A página executou o registro e a tool entrou no `ModelContext` da aba atual.
 
 ### É descobrível no ambiente correto
 
-Um navegador/agente WebMCP compatível consegue executar `getTools()` e receber nome, descrição e schema.
+Um navegador/agente WebMCP compatível consegue executar `getTools()` e receber nome, descriçêo e schema.
 
 ### É utilizável
 
-A tool aceita argumentos válidos, executa a ação, respeita permissões e devolve um resultado compreensível.
+A tool aceita argumentos válidos, executa a açêo, respeita permissões e devolve um resultado compreensível.
 
 ## Agente externo versus agente de navegador
 
@@ -61,7 +61,7 @@ O teste por busca web segue este caminho:
 
 ```text
 pergunta
-→ índice ou recuperação web
+→ índice ou recuperaçêo web
 → conteúdo público
 → resposta
 ```
@@ -77,7 +77,7 @@ usuário abre o site
 → resultado volta dentro da experiência aberta
 ```
 
-Logo, o fato de uma interface do ChatGPT encontrar os cursos, mas não as tools, não mede a descobribilidade WebMCP. Mede apenas a ótima recuperabilidade do catálogo e a ausência de uma ponte WebMCP naquele ambiente.
+Logo, o fato de uma interface do ChatGPT encontrar os cursos, mas nêo as tools, nêo mede a descobribilidade WebMCP. Mede apenas a ótima recuperabilidade do catálogo e a ausência de uma ponte WebMCP naquele ambiente.
 
 Se quisermos que agentes externos encontrem capacidades sem uma aba aberta, será necessária uma camada persistente, como MCP de backend ou API. A arquitetura pode ser híbrida:
 
@@ -86,7 +86,7 @@ MCP/backend
 → agentes externos, cloud e automações persistentes
 
 WebMCP
-→ agente presente na aba, com DOM, cookies, sessão e estado atual
+→ agente presente na aba, com DOM, cookies, sessêo e estado atual
 ```
 
 ## Estados que o scanner deverá usar
@@ -94,29 +94,29 @@ WebMCP
 ### Confirmado
 
 ```text
-✅ Ambiente compatível, tool descoberta e execução validada.
+✅ Ambiente compatível, tool descoberta e execuçêo validada.
 ```
 
 ### Ausente ou inválido
 
 ```text
 ❌ Ambiente compatível, mas nenhuma tool foi registrada,
-o contrato é inválido ou a execução falhou.
+o contrato é inválido ou a execuçêo falhou.
 ```
 
-### Não verificável
+### Nêo verificável
 
 ```text
-◐ O ambiente não oferece WebMCP, a API não estava habilitada
-ou o estado necessário não estava acessível.
+◐ O ambiente nêo oferece WebMCP, a API nêo estava habilitada
+ou o estado necessário nêo estava acessível.
 ```
 
-“Não verificável” deve diminuir a confiança, não virar nota zero automaticamente.
+“Nêo verificável” deve diminuir a confiança, nêo virar nota zero automaticamente.
 
 ## Trabalho futuro no INEMA.club
 
 1. Localizar o código efetivamente usado no deploy.
-2. Procurar `document.modelContext`, `registerTool` e implementação declarativa.
+2. Procurar `document.modelContext`, `registerTool` e implementaçêo declarativa.
 3. Verificar se o registro depende da disponibilidade da API, rota, login ou estado.
 4. Abrir o portal em Chrome compatível com WebMCP, origin trial ou flag de teste.
 5. Usar o Model Context Tool Inspector.
@@ -137,13 +137,13 @@ O prompt de análise deverá:
 
 - distinguir evidência estática de runtime;
 - nunca provar WebMCP apenas pela presença da palavra “WebMCP”;
-- nunca provar ausência apenas porque o código não apareceu no HTML ou GitHub;
+- nunca provar ausência apenas porque o código nêo apareceu no HTML ou GitHub;
 - usar `document.modelContext`;
-- registrar navegador, versão, flag/origin trial e suporte da API;
-- classificar conclusões como `confirmado`, `ausente`, `não verificável` ou `inferência`;
-- exigir evidência de nome, descrição, schema, retorno e efeito da tool;
+- registrar navegador, versêo, flag/origin trial e suporte da API;
+- classificar conclusões como `confirmado`, `ausente`, `nêo verificável` ou `inferência`;
+- exigir evidência de nome, descriçêo, schema, retorno e efeito da tool;
 - distinguir agente de busca, agente externo e agente integrado ao navegador;
-- explicar que WebMCP não substitui SEO, AEO ou GEO.
+- explicar que WebMCP nêo substitui SEO, AEO ou GEO.
 
 ## Melhorias futuras no scanner
 
@@ -151,7 +151,7 @@ O prompt de análise deverá:
 
 Continuar avaliando HTTP, indexabilidade, sitemap, HTML semântico, dados estruturados, conteúdo citável, fallback humano e indícios estáticos de WebMCP.
 
-O scan rápido pode dizer “indício encontrado”, mas não “tool confirmada”.
+O scan rápido pode dizer “indício encontrado”, mas nêo “tool confirmada”.
 
 ### Scan runtime avançado
 
@@ -162,18 +162,18 @@ abrir página em ambiente compatível
 → validar contratos
 → executar tools seguras
 → guardar evidências
-→ testar seleção pelo agente
+→ testar seleçêo pelo agente
 ```
 
-### Pontuação
+### Pontuaçêo
 
 Separar três resultados:
 
-- prontidão estática;
-- implementação WebMCP confirmada;
+- prontidêo estática;
+- implementaçêo WebMCP confirmada;
 - confiança da análise.
 
-Quando o runtime não puder ser executado, mostrar a nota estática e marcar a camada runtime como “não verificada”.
+Quando o runtime nêo puder ser executado, mostrar a nota estática e marcar a camada runtime como “nêo verificada”.
 
 ## Princípio de produto
 
@@ -187,7 +187,7 @@ MCP disponibiliza capacidades persistentes a agentes externos.
 
 ## Referências
 
-- [Especificação atual do WebMCP](https://webmachinelearning.github.io/webmcp/)
+- [Especificaçêo atual do WebMCP](https://webmachinelearning.github.io/webmcp/)
 - [WebMCP no Chrome](https://developer.chrome.com/docs/ai/webmcp)
 - [API imperativa e descoberta de tools](https://developer.chrome.com/docs/ai/webmcp/imperative-api)
 - [Quando usar WebMCP e MCP](https://developer.chrome.com/docs/ai/webmcp/compare-mcp)

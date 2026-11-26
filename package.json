@@ -3,7 +3,7 @@
   "version": "2.2.2",
   "private": true,
   "type": "module",
-  "description": "Scanner passivo de prontidão WebMCP para sites públicos.",
+  "description": "Scanner passivo de prontidêo WebMCP para sites públicos.",
   "scripts": {
     "dev": "npx vercel dev",
     "check": "node scripts/check.mjs",

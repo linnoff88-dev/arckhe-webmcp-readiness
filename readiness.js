@@ -26,7 +26,7 @@ function el(tag, attrs = {}, text = null) {
 }
 
 function findingLabel(status) {
-  return { pass: "Aprovado", warning: "Atenção", fail: "Bloqueador", info: "Informação" }[status] || "Informação";
+  return { pass: "Aprovado", warning: "Atençêo", fail: "Bloqueador", info: "Informaçêo" }[status] || "Informaçêo";
 }
 
 function categoryLabel(category) {
@@ -63,7 +63,7 @@ function renderTools(report) {
       el("code", { class: "text-sm text-sky-400" }, tool.name || "sem_nome"),
       el("span", { class: "px-2 py-1 rounded-full bg-dark-700 text-xs text-neutral-300" }, tool.kind === "declarative" ? "Declarativa" : "Imperativa")
     );
-    item.append(top, el("p", { class: "text-sm text-neutral-400" }, tool.description || "Sem descrição."));
+    item.append(top, el("p", { class: "text-sm text-neutral-400" }, tool.description || "Sem descriçêo."));
     mount.append(item);
   });
 }
@@ -98,7 +98,7 @@ function renderRecommendations(report) {
   const mount = document.querySelector("#recommendation-list");
   mount.replaceChildren();
   if (!report.recommendations.length) {
-    mount.append(el("li", { class: "py-4 text-sm text-neutral-300" }, "Nenhuma correção prioritária foi encontrada neste scan."));
+    mount.append(el("li", { class: "py-4 text-sm text-neutral-300" }, "Nenhuma correçêo prioritária foi encontrada neste scan."));
     return;
   }
   report.recommendations.forEach((item, index) => {
@@ -169,7 +169,7 @@ async function analyze(url) {
       body: JSON.stringify({ url })
     });
     const payload = await response.json();
-    if (!response.ok || !payload.ok) throw new Error(payload.error || "A análise não pôde ser concluída.");
+    if (!response.ok || !payload.ok) throw new Error(payload.error || "A análise nêo pôde ser concluída.");
     renderReport(payload.report);
   } catch (error) {
     document.querySelector("#error-message").textContent = error.message;
