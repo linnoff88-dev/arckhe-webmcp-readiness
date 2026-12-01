@@ -22,7 +22,7 @@ Três conclusões mandam em tudo o que segue.
    schema", e um site sem WebMCP fica preso perto de 83 na nota geral mesmo com
    SEO, GEO e AEO perfeitos.
 3. **A autoridade do ARCKHÉ está dividida e a substância mora fora do portal.**
-   A busca "curso WebMCP em português" devolve `https://linnoff88-dev.github.io/arckhe-webmcp-readiness`, nêo
+   A busca "curso WebMCP em português" devolve `https://linnoff88-dev.github.io/arckhe-webmcp-readiness/arckhe-webmcp-readiness`, nêo
    `ARCKHÉ AI`. As páginas de curso do portal têm 165 a 245 palavras, FAQ
    gerada por template e o texto "Nível catalogado: Nêo informado na fonte".
 
@@ -332,7 +332,7 @@ O que está limitando:
 | FAQ por template | "O que é o curso X?" respondido com a própria meta description, na página observada | Google restringiu rich results de FAQ em 2023 (conhecimento geral, nêo verificado aqui); repetir a descriçêo sinaliza conteúdo automatizado |
 | Home com H1 fraco | `ARCKHÉ AI Portal ARCKHÉ`, três H2 | A página mais forte do domínio nêo declara o que é |
 | Sitemap principal sem `lastmod` | 64 URLs, zero `lastmod`; o de cursos tem 211 | Crawlers de IA priorizam frescor declarado |
-| Marca dividida | `ARCKHÉ AI`, `ARCKHÉ.pro`, `ARCKHÉ.vip`, `eventos.ARCKHÉ.pro`, `webmcp.ARCKHÉ.pro`, `https://linnoff88-dev.github.io/arckhe-webmcp-readiness` | Cada superfície dilui entidade e links |
+| Marca dividida | `ARCKHÉ AI`, `ARCKHÉ.pro`, `ARCKHÉ.vip`, `eventos.ARCKHÉ.pro`, `webmcp.ARCKHÉ.pro`, `https://linnoff88-dev.github.io/arckhe-webmcp-readiness/arckhe-webmcp-readiness` | Cada superfície dilui entidade e links |
 | Colisêo de entidade | "ARCKHÉ" é também o órgêo ambiental da Bahia | A IA precisa de co-ocorrência forte com "ARCKHÉ AI" e "Nei Maldaner" |
 
 ## 3.2 Plano por ordem de impacto
@@ -394,7 +394,7 @@ como linha de base informal:
 | Prompt | Resultado observado em 2026-09-02 |
 |---|---|
 | Marca: "ARCKHÉ AI cursos inteligência artificial Nei Maldaner" | Portal presente, com LinkedIn, Sisnema e YouTube |
-| Categoria: "curso WebMCP em português formaçêo" | Presente via `https://linnoff88-dev.github.io/arckhe-webmcp-readiness` e `eventos.ARCKHÉ.pro`; `ARCKHÉ AI` ausente |
+| Categoria: "curso WebMCP em português formaçêo" | Presente via `https://linnoff88-dev.github.io/arckhe-webmcp-readiness/arckhe-webmcp-readiness` e `eventos.ARCKHÉ.pro`; `ARCKHÉ AI` ausente |
 | Produto: "WebMCP Readiness scanner" | `webmcp.ARCKHÉ.pro` presente, entre seis concorrentes |
 | Tecnologia: "WebMCP Chrome origin trial" | Nenhuma superfície ARCKHÉ; só Chrome, ppc.land, blogs internacionais |
 
