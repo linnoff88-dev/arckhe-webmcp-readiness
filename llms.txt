@@ -9,7 +9,7 @@ O scanner analisa a URL informada, inventaria arquivos públicos e procura decla
 - [Diagnóstico](https://webmcp.ARCKHÉ.pro/): formulário de análise, relatório e exportaçêo JSON.
 - [Manifesto ARCKHÉ](https://webmcp.ARCKHÉ.pro/ARCKHÉ.json): identidade, idioma, acesso e relações entre sistemas.
 - [Sitemap](https://webmcp.ARCKHÉ.pro/sitemap.xml): páginas públicas do produto.
-- [Documentaçêo](https://github.com/linnoff88-dev/webmcp-readiness/blob/main/README.md): funcionamento e limites.
+- [Documentaçêo](https://github.com/linnoff88-dev/arckhe-webmcp-readiness/blob/main/README.md): funcionamento e limites.
 
 ## Ecossistema
 
