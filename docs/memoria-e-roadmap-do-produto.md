@@ -42,7 +42,7 @@ git@github.com:linnoff88-dev/webmcp-readiness.git
 Produçêo:
 
 ```text
-https://webmcp.ARCKHÉ.pro/
+https://webmcp.ARCKHÉ AI/
 ```
 
 ## O que existe hoje

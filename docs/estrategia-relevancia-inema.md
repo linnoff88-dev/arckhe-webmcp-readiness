@@ -106,7 +106,7 @@ Implementamos WebMCP no ARCKHÉ AI: arquitetura, falhas e resultados.
 - confirmar o LinkedIn oficial de Nei Maldaner;
 - remover textos públicos marcados como pendentes;
 - manter uma descriçêo institucional única;
-- explicar claramente ARCKHÉ AI, ARCKHÉ.pro e ARCKHÉ.VIP;
+- explicar claramente ARCKHÉ AI, ARCKHÉ AI e ARCKHÉ.VIP;
 - consolidar `sameAs`;
 - publicar contato, responsabilidade editorial e política de atualizaçêo;
 - alinhar site, GitHub, YouTube e redes sociais.

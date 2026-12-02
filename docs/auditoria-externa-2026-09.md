@@ -1,7 +1,7 @@
 # Auditoria externa — WebMCP Readiness, prompt de correçêo e relevância do ARCKHÉ AI
 
 > Auditoria independente feita em 2 de setembro de 2026 sobre os nove documentos
-> de `docs/`, o código do scanner, o site publicado em `webmcp.ARCKHÉ.pro` e o
+> de `docs/`, o código do scanner, o site publicado em `webmcp.ARCKHÉ AI` e o
 > portal `www.ARCKHÉ AI`.
 > Cada achado está marcado como **reproduzido** (executei e vi o resultado),
 > **observado** (vi em uma resposta HTTP, página ou busca) ou **inferido**
@@ -39,7 +39,7 @@ O incidente descrito em `diagnostico-estabilidade-vercel.md` continua ativo.
 | Testes automatizados | 17 testes, todos passando (`npm test`) |
 | Chromium local | 151.0.7922.108 (snap), `document.modelContext` disponível sem flag |
 | Chromium em produçêo | `@sparticuz/chromium` 149 sem flag; caminho estático |
-| URLs escaneadas localmente | home, `/cursos/`, `/conhecimento/o-que-e-webmcp/`, curso 246 e `webmcp.ARCKHÉ.pro` |
+| URLs escaneadas localmente | home, `/cursos/`, `/conhecimento/o-que-e-webmcp/`, curso 246 e `webmcp.ARCKHÉ AI` |
 | Produçêo | um `POST /api/readiness` com a home do ARCKHÉ AI |
 | Buscas externas | quatro consultas web para presença de marca, categoria e concorrentes |
 
@@ -54,7 +54,7 @@ evidência.
 | `www.ARCKHÉ AI/cursos/` | 86 | 89 | 94 | 80 | 77 | 10.805 | 8 |
 | `/conhecimento/o-que-e-webmcp/` | 89 | 89 | 94 | 88 | 82 | 234 | 8 |
 | `/cursos/246-formacao-webmcp-…/` | 84 | 89 | 94 | 80 | 63 | 165 | 8 |
-| `webmcp.ARCKHÉ.pro/` | 73 | 73 | 71 | 72 | 77 | 272 | 1 |
+| `webmcp.ARCKHÉ AI/` | 73 | 73 | 71 | 72 | 77 | 272 | 1 |
 
 ---
 
@@ -102,7 +102,7 @@ O código em `lib/site-files.mjs:60` também nêo segue `<sitemapindex>`.
 
 | Regra | Regex | Efeito observado |
 |---|---|---|
-| `hasVisibleAuthor` | inclui `\bpor\b` | "Relatório gerado por robôs" conta como autoria. O próprio `webmcp.ARCKHÉ.pro` recebeu "Autoria: identificada" sem ter autor. |
+| `hasVisibleAuthor` | inclui `\bpor\b` | "Relatório gerado por robôs" conta como autoria. O próprio `webmcp.ARCKHÉ AI` recebeu "Autoria: identificada" sem ter autor. |
 | `hasFallbackLanguage` | inclui `fallback` | A home do portal passou em "fallback visível" porque a palavra aparece em um texto explicativo, nêo em um caminho manual. |
 | `definitions` | `\b(é\|…)\b` sem flag `u` | `\b` nêo funciona ao redor de `é`. "WebMCP é uma proposta" devolve `false`. A página de conhecimento reportou 0 definições. |
 | `hasDate` | `atualizado\|publicado` no corpo | Qualquer mençêo à palavra vale como data. |
@@ -145,7 +145,7 @@ ambiente muda e ninguém consegue ver isso no relatório.
 
 ### D8. Erro de infraestrutura vira erro do usuário (reproduzido)
 
-`POST https://webmcp.ARCKHÉ.pro/api/readiness` com a home do ARCKHÉ AI devolveu
+`POST https://webmcp.ARCKHÉ AI/api/readiness` com a home do ARCKHÉ AI devolveu
 HTTP 400, "Nêo foi possível abrir o site: page.goto: net::ERR_INSUFFICIENT_RESOURCES",
 em 780 ms. A mensagem da interface culpa a URL. O handler em `api/readiness.js:50`
 converte toda exceçêo em 400.
@@ -191,7 +191,7 @@ já propõe:
 
 ## 1.3 O scanner reprovado por si mesmo (reproduzido)
 
-`webmcp.ARCKHÉ.pro` pontua 73 no próprio scanner. Faltam canonical, `robots.txt`,
+`webmcp.ARCKHÉ AI` pontua 73 no próprio scanner. Faltam canonical, `robots.txt`,
 `sitemap.xml`, JSON-LD, Open Graph completo, `Origin-Agent-Cluster` e
 `Permissions-Policy: tools=(self)`. Os cabeçalhos observados em produçêo sêo
 apenas `camera=(), microphone=(), geolocation=()`. É a primeira coisa que um
@@ -332,7 +332,7 @@ O que está limitando:
 | FAQ por template | "O que é o curso X?" respondido com a própria meta description, na página observada | Google restringiu rich results de FAQ em 2023 (conhecimento geral, nêo verificado aqui); repetir a descriçêo sinaliza conteúdo automatizado |
 | Home com H1 fraco | `ARCKHÉ AI Portal ARCKHÉ`, três H2 | A página mais forte do domínio nêo declara o que é |
 | Sitemap principal sem `lastmod` | 64 URLs, zero `lastmod`; o de cursos tem 211 | Crawlers de IA priorizam frescor declarado |
-| Marca dividida | `ARCKHÉ AI`, `ARCKHÉ.pro`, `ARCKHÉ.vip`, `eventos.ARCKHÉ.pro`, `webmcp.ARCKHÉ.pro`, `https://linnoff88-dev.github.io/arckhe-webmcp-readiness/arckhe-webmcp-readiness` | Cada superfície dilui entidade e links |
+| Marca dividida | `ARCKHÉ AI`, `ARCKHÉ AI`, `ARCKHÉ.vip`, `eventos.ARCKHÉ AI`, `webmcp.ARCKHÉ AI`, `https://linnoff88-dev.github.io/arckhe-webmcp-readiness/arckhe-webmcp-readiness` | Cada superfície dilui entidade e links |
 | Colisêo de entidade | "ARCKHÉ" é também o órgêo ambiental da Bahia | A IA precisa de co-ocorrência forte com "ARCKHÉ AI" e "Nei Maldaner" |
 
 ## 3.2 Plano por ordem de impacto
@@ -394,8 +394,8 @@ como linha de base informal:
 | Prompt | Resultado observado em 2026-09-02 |
 |---|---|
 | Marca: "ARCKHÉ AI cursos inteligência artificial Nei Maldaner" | Portal presente, com LinkedIn, Sisnema e YouTube |
-| Categoria: "curso WebMCP em português formaçêo" | Presente via `https://linnoff88-dev.github.io/arckhe-webmcp-readiness/arckhe-webmcp-readiness` e `eventos.ARCKHÉ.pro`; `ARCKHÉ AI` ausente |
-| Produto: "WebMCP Readiness scanner" | `webmcp.ARCKHÉ.pro` presente, entre seis concorrentes |
+| Categoria: "curso WebMCP em português formaçêo" | Presente via `https://linnoff88-dev.github.io/arckhe-webmcp-readiness/arckhe-webmcp-readiness` e `eventos.ARCKHÉ AI`; `ARCKHÉ AI` ausente |
+| Produto: "WebMCP Readiness scanner" | `webmcp.ARCKHÉ AI` presente, entre seis concorrentes |
 | Tecnologia: "WebMCP Chrome origin trial" | Nenhuma superfície ARCKHÉ; só Chrome, ppc.land, blogs internacionais |
 
 O objetivo de seis meses é a categoria e a tecnologia devolverem `ARCKHÉ AI`.
@@ -417,7 +417,7 @@ setembro, virar a prova de que a formaçêo entrega o que ensina.
 | P0 | Devolver 503 em saturaçêo, retry único e limite de concorrência (D8) | 1 | horas |
 | P0 | Corrigir `inputSchema` string e feature detection (D1, D2) | 1 | 1 hora |
 | P0 | Registrar versêo do scanner, do navegador e caminho de descoberta (D7) | 1 | 1 hora |
-| P0 | `webmcp.ARCKHÉ.pro` passar no próprio scanner (1.3) | 1 | 1 hora |
+| P0 | `webmcp.ARCKHÉ AI` passar no próprio scanner (1.3) | 1 | 1 hora |
 | P1 | Ler todos os sitemaps e índices; alertar `lastmod` baixo (D3) | 1 | horas |
 | P1 | Corrigir regex Unicode, `por`, `fallback`; deduplicar tools (D4, D5) | 1 | horas |
 | P1 | Fechar IPv4 mapeado em IPv6 e CGNAT (D6) | 1 | 1 hora |

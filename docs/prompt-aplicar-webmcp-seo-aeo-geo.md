@@ -143,7 +143,7 @@ Execute o trabalho de ponta a ponta seguindo estas regras:
 - O trabalho termina no `git push`. O deploy é automático e é responsabilidade
   do proprietário; nêo consulte nem aguarde o Vercel.
 - Quando o proprietário confirmar que a versêo está no ar, execute o scanner:
-  POST https://webmcp.ARCKHÉ.pro/api/readiness
+  POST https://webmcp.ARCKHÉ AI/api/readiness
   Body JSON: {"url":"[URL_DO_SITE]"}
 - Compare as pontuações antes e depois.
 - Apresente o resultado por categoria: WebMCP, SEO, AEO, GEO e geral.

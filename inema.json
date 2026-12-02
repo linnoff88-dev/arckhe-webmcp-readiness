@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "id": "ARCKHÉ.webmcp-readiness",
   "name": "WebMCP Readiness",
-  "url": "https://webmcp.ARCKHÉ.pro/",
+  "url": "https://webmcp.ARCKHÉ AI/",
   "languages": [
     "pt-BR"
   ],
   "access": "public",
   "description": "Scanner passivo de sites públicos com evidências de WebMCP, SEO, GEO e AEO.",
   "discovery": {
-    "llms": "https://webmcp.ARCKHÉ.pro/llms.txt",
-    "robots": "https://webmcp.ARCKHÉ.pro/robots.txt",
+    "llms": "https://webmcp.ARCKHÉ AI/llms.txt",
+    "robots": "https://webmcp.ARCKHÉ AI/robots.txt",
     "sitemaps": [
-      "https://webmcp.ARCKHÉ.pro/sitemap.xml"
+      "https://webmcp.ARCKHÉ AI/sitemap.xml"
     ]
   },
   "related_systems": [
@@ -27,7 +27,7 @@
     },
     {
       "id": "ARCKHÉ.news",
-      "url": "https://news.ARCKHÉ.pro/",
+      "url": "https://news.ARCKHÉ AI/",
       "languages": [
         "pt-BR",
         "en",
@@ -36,7 +36,7 @@
     },
     {
       "id": "ARCKHÉ.eventos",
-      "url": "https://eventos.ARCKHÉ.pro/",
+      "url": "https://eventos.ARCKHÉ AI/",
       "languages": [
         "pt-BR",
         "en",
@@ -45,7 +45,7 @@
     },
     {
       "id": "ARCKHÉ.cerebro-vip",
-      "url": "https://cvip.ARCKHÉ.pro/",
+      "url": "https://cvip.ARCKHÉ AI/",
       "access": "subscription"
     }
   ],

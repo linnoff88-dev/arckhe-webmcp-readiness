@@ -38,7 +38,7 @@ O schema v2 inclui:
 - nota geral e quatro notas independentes;
 - evidências aprovadas, alertas e bloqueadores;
 - até 12 correções priorizadas;
-- cursos recomendados no ARCKHÉ AI e ARCKHÉ AI PRO;
+- cursos recomendados no ARCKHÉ AI e ARCKHÉ AI;
 - próximos scanners avançados, identificados como planejados nas fases Builder, Integrator, Agent Developer e Expert;
 - exportação integral em JSON.
 
@@ -51,7 +51,7 @@ As pesquisas, decisões e propostas de evolução estão organizadas na
 - estudo do Semrush AI Visibility;
 - proposta de monitoramento em plataformas de IA;
 - validação runtime WebMCP;
-- estratégia de relevância do ARCKHÉ AI.club;
+- estratégia de relevância do ARCKHÉ AI;
 - diagnóstico de estabilidade no Vercel;
 - plano do scanner avançado e prompts reutilizáveis.
 

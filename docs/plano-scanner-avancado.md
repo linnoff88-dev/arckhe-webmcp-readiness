@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Complementar o scan rápido do `webmcp.ARCKHÉ.pro` com um worker em VPS capaz de
+Complementar o scan rápido do `webmcp.ARCKHÉ AI` com um worker em VPS capaz de
 auditar páginas renderizadas, bundles JavaScript externos e, quando o navegador
 permitir, ferramentas WebMCP imperativas em tempo de execuçêo.
 
