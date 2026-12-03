@@ -191,5 +191,5 @@ MCP disponibiliza capacidades persistentes a agentes externos.
 - [WebMCP no Chrome](https://developer.chrome.com/docs/ai/webmcp)
 - [API imperativa e descoberta de tools](https://developer.chrome.com/docs/ai/webmcp/imperative-api)
 - [Quando usar WebMCP e MCP](https://developer.chrome.com/docs/ai/webmcp/compare-mcp)
-- [ARCKHÉ AI](https://www.ARCKHÉ AI/)
-- [Catálogo de cursos do ARCKHÉ AI](https://www.ARCKHÉ AI/cursos/)
+- [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
+- [Catálogo de cursos do ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
