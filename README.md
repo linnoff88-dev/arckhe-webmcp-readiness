@@ -107,7 +107,7 @@ npx vercel deploy --prod
 URLs com credenciais, protocolos diferentes de HTTP/HTTPS e endereços privados são bloqueados. Redirecionamentos dos arquivos públicos são revalidados, as respostas têm limite de tamanho e cada análise usa um novo contexto de navegador.
 
 Projeto independente do ecossistema ARCKHÉ AI, utilizado como laboratório pela
-[Formação WebMCP](https://linnoff88-dev.github.io/arckhe-webmcp-readiness/webmcp-1-formacao/).
+[Formação WebMCP](https://linnoff88-dev.github.io/arckhe-webmcp-readiness/).
 
 ## Descoberta entre sistemas
 

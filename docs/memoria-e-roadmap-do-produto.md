@@ -283,8 +283,8 @@ canonical, páginas de conhecimento e catálogo legível. O caso demonstrou que:
 
 - [Índice da documentaçêo](./README.md)
 - [Relatório Semrush e monitoramento em IA](./relatorio-semrush-e-monitoramento-ia.md)
-- [Validaçêo runtime do ARCKHÉ AI](./nota-validacao-runtime-webmcp-ARCKHÉ.md)
-- [Estratégia de relevância do ARCKHÉ AI](./estrategia-relevancia-ARCKHÉ.md)
+- [Validaçêo runtime do ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-webmcp-readiness/)
+- [Estratégia de relevância do ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-webmcp-readiness/)
 - [Estabilidade no Vercel](./diagnostico-estabilidade-vercel.md)
 - [Plano do scanner avançado](./plano-scanner-avancado.md)
 
